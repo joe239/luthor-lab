@@ -1,6 +1,6 @@
 // Static Folio assets only. No document store access and no runtime URL cache.
 // The build inserts the exact version and SHA-256 of every application resource.
-const build="09d14a4436d781ee9971d055"
+const build="4b969752a7a11bbaba2fb06a"
 const digests={
   "manifest.webmanifest": "ae67462331e0afe1bd547d6dbb203291902d5ba23171d0fd436097a06428caa0",
   "apple-touch-icon.png": "db0f1f2deda8452967391a3bba35470c4682a3c24530d3e59eed2e7440f10424",
@@ -8,7 +8,7 @@ const digests={
   "icon-512.png": "f32c5f713c638722b21f71b3d0a7c7f3b65d95402ed4c6c04c2905f1d456ceeb",
   "maskable-192.png": "8bbfafd6dde5fc1e993e258258adfd76b350846a7d9649ead418a254ad04ea9a",
   "maskable-512.png": "bc6bb89d5dbb0e9a82e33e5a8889f2b97733116d4a8302100bc90ff9b93f9172",
-  "index.html": "f4c4abf484dcda9dd7c956cf757d4c2d6bc2d4eab3b2c24036a3e002a1716a8e"
+  "index.html": "7bb529fb68311919be622092f55cb0a3581215141caf91ad2c1058ea92ef2fef"
 }
 const base=self.registration.scope
 if(new URL(base).pathname!=='/folio/')throw Error('Unexpected Folio scope')
