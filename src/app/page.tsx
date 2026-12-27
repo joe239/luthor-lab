@@ -45,8 +45,8 @@ function ProductIcon({
     <img
       className={variant ? `lab-card-icon lab-card-icon--${variant}` : "lab-card-icon"}
       src={src}
-      width={28}
-      height={28}
+      width={56}
+      height={56}
       alt=""
     />
   );
@@ -108,78 +108,70 @@ export default function LabPage() {
               Lab products.
             </h2>
             <div className="lab-cards">
-              <article className="lab-card lab-reveal lab-reveal--d1">
+              <Link
+                href="/riskpro"
+                className="lab-card lab-reveal lab-reveal--d1"
+                aria-labelledby="card-riskpro"
+              >
                 <span className="lab-status lab-status--live">Live</span>
-                <ProductIcon src="/riskpro/apple-icon.png" variant="rounded" />
-                <h3 className="lab-card-name">RiskPRO</h3>
+                <h3 id="card-riskpro" className="lab-card-name">RiskPRO</h3>
                 <p className="lab-card-sub">Risk assessment</p>
                 <p>
                   An independent risk read on US/EU stocks and UCITS ETFs —
                   three risk dimensions, a clear verdict, PRIIPs risk class
                   from live market data.
                 </p>
-                <div className="lab-card-actions">
-                  <Link href="/riskpro" className="lab-card-open">
-                    View product →
-                  </Link>
-                </div>
-              </article>
+                <ProductIcon src="/riskpro/apple-icon.png" variant="rounded" />
+              </Link>
 
-              <article className="lab-card lab-reveal lab-reveal--d2">
+              <a
+                href="/onde-dallo-stretto"
+                className="lab-card lab-reveal lab-reveal--d2"
+                aria-labelledby="card-onde"
+              >
                 <span className="lab-status lab-status--live">Live</span>
-                <ProductIcon src="/lab/onde-icon.png" variant="outlined" />
-                <h3 className="lab-card-name">Onde dallo Stretto</h3>
+                <h3 id="card-onde" className="lab-card-name">Onde dallo Stretto</h3>
                 <p className="lab-card-sub">The radio from home</p>
                 <p>
                   An Italian radio app that works like a real car radio — you
                   turn through the FM dial and pick up the local stations you
                   would receive driving between Sicily and Calabria.
                 </p>
-                <div className="lab-card-actions">
-                  <a href="/onde-dallo-stretto" className="lab-card-open">
-                    View product →
-                  </a>
-                </div>
-              </article>
+                <ProductIcon src="/lab/onde-icon.png" variant="outlined" />
+              </a>
 
-              <article className="lab-card lab-reveal lab-reveal--d3">
+              <a
+                href="https://imeditazione.com"
+                rel="noreferrer"
+                className="lab-card lab-reveal lab-reveal--d3"
+                aria-labelledby="card-imeditazione"
+              >
                 <span className="lab-status lab-status--live">Live</span>
-                <ProductIcon src="/lab/imeditazione-icon.png" variant="rounded" />
-                <h3 className="lab-card-name">iMeditazione</h3>
+                <h3 id="card-imeditazione" className="lab-card-name">iMeditazione</h3>
                 <p className="lab-card-sub">Guided meditation in Italian</p>
                 <p>
                   Discover guided meditations in Italian and take a moment for
                   yourself. A simple, free app for your daily meditation practice,
                   with no account required.
                 </p>
-                <div className="lab-card-actions">
-                  <a
-                    href="https://imeditazione.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="lab-card-open"
-                  >
-                    Visit site →
-                  </a>
-                </div>
-              </article>
+                <ProductIcon src="/lab/imeditazione-icon.png" variant="rounded" />
+              </a>
 
-              <article className="lab-card lab-reveal lab-reveal--d4">
+              <a
+                href="/folio/"
+                className="lab-card lab-reveal lab-reveal--d4"
+                aria-labelledby="card-folio"
+              >
                 <span className="lab-status lab-status--beta">Beta</span>
-                <ProductIcon src="/folio/icon-192.png" />
-                <h3 className="lab-card-name">Folio</h3>
+                <h3 id="card-folio" className="lab-card-name">Folio</h3>
                 <p className="lab-card-sub">CV &amp; Cover Letter Builder</p>
                 <p>
                   Build your CV and cover letter with 15 professional templates.
                   Work offline and download free PDFs on your device. No account
                   needed.
                 </p>
-                <div className="lab-card-actions">
-                  <a href="/folio/" className="lab-card-open" aria-label="View product — Folio, free CV and cover letter builder">
-                    View product →
-                  </a>
-                </div>
-              </article>
+                <ProductIcon src="/folio/icon-192.png" />
+              </a>
             </div>
           </div>
         </section>

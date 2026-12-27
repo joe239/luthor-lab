@@ -34,8 +34,7 @@ function StoreButtons({ getApple, getGoogle }: { getApple: string; getGoogle: st
       <a
         className="lab-store-btn"
         href={ONDE_GOOGLE_PLAY_URL}
-        target="_blank"
-        rel="noopener noreferrer"
+        rel="noreferrer"
       >
         <svg
           className="lab-store-btn-icon"

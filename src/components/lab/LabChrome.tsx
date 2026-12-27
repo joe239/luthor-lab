@@ -71,8 +71,7 @@ export function AppStoreBadge({
       <a
         className="lab-store-btn"
         href={storeUrl}
-        target="_blank"
-        rel="noopener noreferrer"
+        rel="noreferrer"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img className="lab-store-btn-icon" src="/lab/store-apple.png" alt="" />
@@ -107,8 +106,7 @@ export function GooglePlayBadge({
       <a
         className="lab-store-btn"
         href={storeUrl}
-        target="_blank"
-        rel="noopener noreferrer"
+        rel="noreferrer"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
