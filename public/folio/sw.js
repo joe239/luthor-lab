@@ -1,12 +1,12 @@
 // Static Folio assets only. No document store access and no runtime URL cache.
 // The build inserts the exact version and SHA-256 of every application resource.
-const build="b58c61ad18f68de4b05977b0"
+const build="0b05493db86a3de8178f1eb1"
 const digests={
-  "index.html": "5a122ab7d1e88aa2c703b889061f0ac1778fd12ba4e4ed91c9333aea708da06f",
-  "it/index.html": "39a55b931a5520b3ddd72af3f7769e7fac7d6fcf0cb95cf1d6961d6e463625f8",
-  "fr/index.html": "c978a3c424dcf4cdb6726fd18433be216923d53c77340241f540462a4021acbb",
-  "de/index.html": "70d9eb4e6ff159f4a767917e5a7596feba5b00c9f282ff7b04dae1b0786a14ee",
-  "es/index.html": "11f0af7443429d347e1de69d40be8cc3afc0a27f45bd18813fdd5226274a4524",
+  "index.html": "ef1fa15ae35e618da7a400df776edf1dbc985707b74002062a200e6d2d7c962c",
+  "it/index.html": "fd0ed24592e7c1292238bc37d451a1e1dd9ba3b2ff8e90f6d83e72fa0b6856bc",
+  "fr/index.html": "e33ab6c3027d31952ef5956b7821936a72b24c1148646b2fbc4b7f234f155f40",
+  "de/index.html": "858c4c44f5c6098113a787ad81898d6efb5551d8fcd6c9ee1b18c7c46ada3274",
+  "es/index.html": "fb668206161bbe8ad105cac18e75b9d78aa7cf23ecc7d13b52148acc97acb949",
   "manifest.webmanifest": "ae67462331e0afe1bd547d6dbb203291902d5ba23171d0fd436097a06428caa0",
   "apple-touch-icon.png": "db0f1f2deda8452967391a3bba35470c4682a3c24530d3e59eed2e7440f10424",
   "icon-192.png": "4eb7d7fa217f442b767785397d72926bc6e2c6391230d6c1d50d0207e6d5ed26",
@@ -16,7 +16,7 @@ const digests={
   "print-38b0a71a76a84444.js": "38b0a71a76a84444c8c93580a94cfbc10a4a2ac29af224bf7c7cd27e98c7c4fc",
   "read-d85d5249f07e00fb.js": "d85d5249f07e00fb951560074c447128a1aee3a969cde03ff41de7cae70a9106",
   "ocr-e4daf2890875a46b.js": "e4daf2890875a46be4732ec35492830b433c7cfef726e7ce52ee1cf6745eb063",
-  "editor-e88244903ef9ecc4.js": "e88244903ef9ecc4da55007bfb76aa18268a43793b7292ff5ce0c1665c8a84a4"
+  "editor-5fab7ab426ba6642.js": "5fab7ab426ba664215c61bd35770dec485dd6b6687f2fcf315bb789a1e3a6ae5"
 }
 const base=self.registration.scope
 if(new URL(base).pathname!=='/folio/')throw Error('Unexpected Folio scope')
