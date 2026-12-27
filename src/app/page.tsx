@@ -166,7 +166,7 @@ export default function LabPage() {
                 <h3 id="card-folio" className="lab-card-name">Folio</h3>
                 <p className="lab-card-sub">CV &amp; Cover Letter Builder</p>
                 <p>
-                  Build your CV and cover letter with 15 professional templates.
+                  Build your CV and cover letter with 16 professional templates.
                   Work offline and download free PDFs on your device. No account
                   needed.
                 </p>
