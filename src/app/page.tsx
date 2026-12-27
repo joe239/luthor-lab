@@ -45,8 +45,8 @@ function ProductIcon({
     <img
       className={variant ? `lab-card-icon lab-card-icon--${variant}` : "lab-card-icon"}
       src={src}
-      width={56}
-      height={56}
+      width={160}
+      height={160}
       alt=""
     />
   );
@@ -110,7 +110,7 @@ export default function LabPage() {
             <div className="lab-cards">
               <Link
                 href="/riskpro"
-                className="lab-card lab-reveal lab-reveal--d1"
+                className="lab-card lab-card--riskpro lab-reveal lab-reveal--d1"
                 aria-labelledby="card-riskpro"
               >
                 <span className="lab-status lab-status--live">Live</span>
@@ -126,7 +126,7 @@ export default function LabPage() {
 
               <a
                 href="/onde-dallo-stretto"
-                className="lab-card lab-reveal lab-reveal--d2"
+                className="lab-card lab-card--onde lab-reveal lab-reveal--d2"
                 aria-labelledby="card-onde"
               >
                 <span className="lab-status lab-status--live">Live</span>
@@ -143,7 +143,7 @@ export default function LabPage() {
               <a
                 href="https://imeditazione.com"
                 rel="noreferrer"
-                className="lab-card lab-reveal lab-reveal--d3"
+                className="lab-card lab-card--imeditazione lab-reveal lab-reveal--d3"
                 aria-labelledby="card-imeditazione"
               >
                 <span className="lab-status lab-status--live">Live</span>
@@ -159,7 +159,7 @@ export default function LabPage() {
 
               <a
                 href="/folio/"
-                className="lab-card lab-reveal lab-reveal--d4"
+                className="lab-card lab-card--folio lab-reveal lab-reveal--d4"
                 aria-labelledby="card-folio"
               >
                 <span className="lab-status lab-status--beta">Beta</span>

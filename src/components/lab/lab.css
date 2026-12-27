@@ -265,30 +265,53 @@
 
 .lab-card {
   position: relative;
+  overflow: hidden;
+  isolation: isolate;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  background: var(--cream);
+  background-color: var(--cream);
+  background-image: radial-gradient(
+    ellipse 180px 134px at 89% 102%,
+    var(--card-glow),
+    transparent
+  );
   border: 1px solid var(--line);
   border-top: 3px solid var(--green);
   border-radius: 14px;
-  padding: 26px 22px 22px;
+  /* Reserve the visible part of the tilted icon and a gap below the copy. */
+  padding: 26px 22px 165px;
   text-decoration: none;
   color: inherit;
   transition: box-shadow 0.18s ease, transform 0.18s ease;
 }
 
-.lab-card p:last-of-type {
-  margin-bottom: 20px;
+.lab-card--riskpro {
+  --card-glow: rgb(220 222 224 / 13%);
+}
+
+.lab-card--onde {
+  --card-glow: rgb(239 174 95 / 13%);
+}
+
+.lab-card--imeditazione {
+  --card-glow: rgb(28 142 246 / 13%);
+}
+
+.lab-card--folio {
+  --card-glow: rgb(237 185 19 / 13%);
 }
 
 .lab-card-icon {
-  align-self: flex-end;
-  margin-top: auto;
-  width: 56px;
-  height: 56px;
+  position: absolute;
+  right: 0;
+  bottom: -32px;
+  width: 160px;
+  height: 160px;
   object-fit: contain;
-  filter: drop-shadow(0 4px 7px rgba(0, 0, 0, 0.22));
+  transform: rotate(-10deg);
+  filter: drop-shadow(0 6px 18px #0005);
+  mask-image: linear-gradient(#000 36%, #000e 60%, #0008 80%, transparent 97%);
 }
 
 /* Match Folio’s native corners on square app artwork. */
@@ -298,7 +321,18 @@
 }
 
 .lab-card-icon--outlined {
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid #ffffff22;
+  mask-image: linear-gradient(#000 42%, #000e 65%, #000a 82%, transparent 96%);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .lab-card-icon {
+    transition: translate 0.32s ease;
+  }
+
+  .lab-card:is(:hover, :focus-visible) .lab-card-icon {
+    translate: -4px -6px;
+  }
 }
 
 .lab-card:hover {
