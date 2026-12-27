@@ -33,6 +33,7 @@ const PUBLIC_ROUTES = [
   "/onde-dallo-stretto/it/privacy",
   "/riskpro",
   "/riskpro/privacy",
+  "/folio/",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {

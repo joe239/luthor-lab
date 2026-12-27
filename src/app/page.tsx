@@ -140,6 +140,29 @@ export default function LabPage() {
                   </a>
                 </div>
               </article>
+
+              <article className="lab-card lab-reveal lab-reveal--d4">
+                <span className="lab-status lab-status--beta">Beta</span>
+                <img
+                  className="lab-card-icon"
+                  src="/folio/icon-192.png"
+                  width={24}
+                  height={24}
+                  alt=""
+                />
+                <h3 className="lab-card-name">Folio</h3>
+                <p className="lab-card-sub">CV &amp; Cover Letter Builder</p>
+                <p>
+                  Create professional CVs and cover letters directly on your
+                  device. 15 templates, offline functionality, no registration
+                  and no subscriptions.
+                </p>
+                <div className="lab-card-actions">
+                  <a href="/folio/" className="lab-card-open">
+                    View product →
+                  </a>
+                </div>
+              </article>
             </div>
           </div>
         </section>
