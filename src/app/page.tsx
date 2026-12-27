@@ -34,6 +34,24 @@ export const metadata: Metadata = {
 
 export const dynamic = "force-static";
 
+function ProductIcon({
+  src,
+  variant,
+}: {
+  src: string;
+  variant?: "rounded" | "outlined";
+}) {
+  return (
+    <img
+      className={variant ? `lab-card-icon lab-card-icon--${variant}` : "lab-card-icon"}
+      src={src}
+      width={28}
+      height={28}
+      alt=""
+    />
+  );
+}
+
 export default function LabPage() {
   return (
     <div className="lab-root">
@@ -92,6 +110,7 @@ export default function LabPage() {
             <div className="lab-cards">
               <article className="lab-card lab-reveal lab-reveal--d1">
                 <span className="lab-status lab-status--live">Live</span>
+                <ProductIcon src="/riskpro/apple-icon.png" variant="rounded" />
                 <h3 className="lab-card-name">RiskPRO</h3>
                 <p className="lab-card-sub">Risk assessment</p>
                 <p>
@@ -108,6 +127,7 @@ export default function LabPage() {
 
               <article className="lab-card lab-reveal lab-reveal--d2">
                 <span className="lab-status lab-status--live">Live</span>
+                <ProductIcon src="/lab/onde-icon.png" variant="outlined" />
                 <h3 className="lab-card-name">Onde dallo Stretto</h3>
                 <p className="lab-card-sub">The radio from home</p>
                 <p>
@@ -124,10 +144,13 @@ export default function LabPage() {
 
               <article className="lab-card lab-reveal lab-reveal--d3">
                 <span className="lab-status lab-status--live">Live</span>
+                <ProductIcon src="/lab/imeditazione-icon.png" variant="rounded" />
                 <h3 className="lab-card-name">iMeditazione</h3>
                 <p className="lab-card-sub">Guided meditation in Italian</p>
                 <p>
-                  Free, no account, nothing to sign up for. On the App Store.
+                  Discover guided meditations in Italian and take a moment for
+                  yourself. A simple, free app for your daily meditation practice,
+                  with no account required.
                 </p>
                 <div className="lab-card-actions">
                   <a
@@ -143,13 +166,7 @@ export default function LabPage() {
 
               <article className="lab-card lab-reveal lab-reveal--d4">
                 <span className="lab-status lab-status--beta">Beta</span>
-                <img
-                  className="lab-card-icon"
-                  src="/folio/icon-192.png"
-                  width={24}
-                  height={24}
-                  alt=""
-                />
+                <ProductIcon src="/folio/icon-192.png" />
                 <h3 className="lab-card-name">Folio</h3>
                 <p className="lab-card-sub">CV &amp; Cover Letter Builder</p>
                 <p>
