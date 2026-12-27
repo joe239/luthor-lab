@@ -6,6 +6,41 @@
 
 /folio/*
   Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+  Permissions-Policy: camera=(self), microphone=(), geolocation=(), payment=(), usb=()
+  X-Frame-Options: DENY
+
+/folio/
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; script-src https://luthorlab.com/folio/ 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://luthorlab.com/folio/apple-touch-icon.png https://luthorlab.com/folio/icon-192.png https://luthorlab.com/folio/icon-512.png https://luthorlab.com/folio/maskable-192.png https://luthorlab.com/folio/maskable-512.png; manifest-src https://luthorlab.com/folio/manifest.webmanifest; worker-src https://luthorlab.com/folio/sw.js blob:
+
+/folio/index.html
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; script-src https://luthorlab.com/folio/ 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://luthorlab.com/folio/apple-touch-icon.png https://luthorlab.com/folio/icon-192.png https://luthorlab.com/folio/icon-512.png https://luthorlab.com/folio/maskable-192.png https://luthorlab.com/folio/maskable-512.png; manifest-src https://luthorlab.com/folio/manifest.webmanifest; worker-src https://luthorlab.com/folio/sw.js blob:
+
+/folio/it/
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; script-src https://luthorlab.com/folio/ 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://luthorlab.com/folio/apple-touch-icon.png https://luthorlab.com/folio/icon-192.png https://luthorlab.com/folio/icon-512.png https://luthorlab.com/folio/maskable-192.png https://luthorlab.com/folio/maskable-512.png; manifest-src https://luthorlab.com/folio/manifest.webmanifest; worker-src https://luthorlab.com/folio/sw.js blob:
+
+/folio/it/index.html
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; script-src https://luthorlab.com/folio/ 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://luthorlab.com/folio/apple-touch-icon.png https://luthorlab.com/folio/icon-192.png https://luthorlab.com/folio/icon-512.png https://luthorlab.com/folio/maskable-192.png https://luthorlab.com/folio/maskable-512.png; manifest-src https://luthorlab.com/folio/manifest.webmanifest; worker-src https://luthorlab.com/folio/sw.js blob:
+
+/folio/fr/
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; script-src https://luthorlab.com/folio/ 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://luthorlab.com/folio/apple-touch-icon.png https://luthorlab.com/folio/icon-192.png https://luthorlab.com/folio/icon-512.png https://luthorlab.com/folio/maskable-192.png https://luthorlab.com/folio/maskable-512.png; manifest-src https://luthorlab.com/folio/manifest.webmanifest; worker-src https://luthorlab.com/folio/sw.js blob:
+
+/folio/fr/index.html
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; script-src https://luthorlab.com/folio/ 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://luthorlab.com/folio/apple-touch-icon.png https://luthorlab.com/folio/icon-192.png https://luthorlab.com/folio/icon-512.png https://luthorlab.com/folio/maskable-192.png https://luthorlab.com/folio/maskable-512.png; manifest-src https://luthorlab.com/folio/manifest.webmanifest; worker-src https://luthorlab.com/folio/sw.js blob:
+
+/folio/de/
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; script-src https://luthorlab.com/folio/ 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://luthorlab.com/folio/apple-touch-icon.png https://luthorlab.com/folio/icon-192.png https://luthorlab.com/folio/icon-512.png https://luthorlab.com/folio/maskable-192.png https://luthorlab.com/folio/maskable-512.png; manifest-src https://luthorlab.com/folio/manifest.webmanifest; worker-src https://luthorlab.com/folio/sw.js blob:
+
+/folio/de/index.html
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; script-src https://luthorlab.com/folio/ 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://luthorlab.com/folio/apple-touch-icon.png https://luthorlab.com/folio/icon-192.png https://luthorlab.com/folio/icon-512.png https://luthorlab.com/folio/maskable-192.png https://luthorlab.com/folio/maskable-512.png; manifest-src https://luthorlab.com/folio/manifest.webmanifest; worker-src https://luthorlab.com/folio/sw.js blob:
+
+/folio/es/
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; script-src https://luthorlab.com/folio/ 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://luthorlab.com/folio/apple-touch-icon.png https://luthorlab.com/folio/icon-192.png https://luthorlab.com/folio/icon-512.png https://luthorlab.com/folio/maskable-192.png https://luthorlab.com/folio/maskable-512.png; manifest-src https://luthorlab.com/folio/manifest.webmanifest; worker-src https://luthorlab.com/folio/sw.js blob:
+
+/folio/es/index.html
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; script-src https://luthorlab.com/folio/ 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://luthorlab.com/folio/apple-touch-icon.png https://luthorlab.com/folio/icon-192.png https://luthorlab.com/folio/icon-512.png https://luthorlab.com/folio/maskable-192.png https://luthorlab.com/folio/maskable-512.png; manifest-src https://luthorlab.com/folio/manifest.webmanifest; worker-src https://luthorlab.com/folio/sw.js blob:
 
 /folio/sw.js
   Service-Worker-Allowed: /folio/
+  Content-Security-Policy: default-src 'none'; script-src 'none'; connect-src https://luthorlab.com/folio/; frame-ancestors 'none'

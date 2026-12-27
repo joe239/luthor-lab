@@ -1,22 +1,22 @@
 // Static Folio assets only. No document store access and no runtime URL cache.
 // The build inserts the exact version and SHA-256 of every application resource.
-const build="bbca45bd04b633286ad5862b"
+const build="b58c61ad18f68de4b05977b0"
 const digests={
-  "index.html": "8105bf18c6c73436ac5e4b93f85aeed209168a95cc5bbcf674ab57cb711aaa86",
-  "it/index.html": "a0a06949b7cadc04b4d78dfc68a4824c2f3b83571cf2f68c1721f181f62012e5",
-  "fr/index.html": "b45bddca695890a2771a73b1daf0b45533de9c3689116ee8f5a0a01f6f35d51b",
-  "de/index.html": "c75a7a4a76e0c2a994c24d886b62e09cb3c9b3a4c105f48c8187a226af27985d",
-  "es/index.html": "3ef3ed6fa6f2991783a0260eeb5428f38d30faedbb9085eb7e55aa7d2de4c549",
+  "index.html": "5a122ab7d1e88aa2c703b889061f0ac1778fd12ba4e4ed91c9333aea708da06f",
+  "it/index.html": "39a55b931a5520b3ddd72af3f7769e7fac7d6fcf0cb95cf1d6961d6e463625f8",
+  "fr/index.html": "c978a3c424dcf4cdb6726fd18433be216923d53c77340241f540462a4021acbb",
+  "de/index.html": "70d9eb4e6ff159f4a767917e5a7596feba5b00c9f282ff7b04dae1b0786a14ee",
+  "es/index.html": "11f0af7443429d347e1de69d40be8cc3afc0a27f45bd18813fdd5226274a4524",
   "manifest.webmanifest": "ae67462331e0afe1bd547d6dbb203291902d5ba23171d0fd436097a06428caa0",
   "apple-touch-icon.png": "db0f1f2deda8452967391a3bba35470c4682a3c24530d3e59eed2e7440f10424",
   "icon-192.png": "4eb7d7fa217f442b767785397d72926bc6e2c6391230d6c1d50d0207e6d5ed26",
   "icon-512.png": "f32c5f713c638722b21f71b3d0a7c7f3b65d95402ed4c6c04c2905f1d456ceeb",
   "maskable-192.png": "8bbfafd6dde5fc1e993e258258adfd76b350846a7d9649ead418a254ad04ea9a",
   "maskable-512.png": "bc6bb89d5dbb0e9a82e33e5a8889f2b97733116d4a8302100bc90ff9b93f9172",
-  "print-8d7e7db2c15aada0.js": "8d7e7db2c15aada0ee118f2a0df59658d091ab0490b421b64129c21821f3e270",
-  "read-8cc2198f2290fe9f.js": "8cc2198f2290fe9fa69f350bcf9ed8a3f22a2638c3a2b85d8a2f7cc6379442ef",
+  "print-38b0a71a76a84444.js": "38b0a71a76a84444c8c93580a94cfbc10a4a2ac29af224bf7c7cd27e98c7c4fc",
+  "read-d85d5249f07e00fb.js": "d85d5249f07e00fb951560074c447128a1aee3a969cde03ff41de7cae70a9106",
   "ocr-e4daf2890875a46b.js": "e4daf2890875a46be4732ec35492830b433c7cfef726e7ce52ee1cf6745eb063",
-  "editor-f877526e66787c7e.js": "f877526e66787c7e980850180892b09a45db71d1bb26b0215f51a39d84d94fe2"
+  "editor-e88244903ef9ecc4.js": "e88244903ef9ecc4da55007bfb76aa18268a43793b7292ff5ce0c1665c8a84a4"
 }
 const base=self.registration.scope
 if(new URL(base).pathname!=='/folio/')throw Error('Unexpected Folio scope')
