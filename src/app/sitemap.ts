@@ -34,6 +34,10 @@ const PUBLIC_ROUTES = [
   "/riskpro",
   "/riskpro/privacy",
   "/folio/",
+  "/folio/it/",
+  "/folio/fr/",
+  "/folio/de/",
+  "/folio/es/",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {

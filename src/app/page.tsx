@@ -170,12 +170,12 @@ export default function LabPage() {
                 <h3 className="lab-card-name">Folio</h3>
                 <p className="lab-card-sub">CV &amp; Cover Letter Builder</p>
                 <p>
-                  Create professional CVs and cover letters directly on your
-                  device. 15 templates, offline functionality, no registration
-                  and no subscriptions.
+                  Build your CV and cover letter with 15 professional templates.
+                  Work offline and download free PDFs on your device. No account
+                  needed.
                 </p>
                 <div className="lab-card-actions">
-                  <a href="/folio/" className="lab-card-open">
+                  <a href="/folio/" className="lab-card-open" aria-label="View product — Folio, free CV and cover letter builder">
                     View product →
                   </a>
                 </div>
