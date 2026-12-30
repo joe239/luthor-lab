@@ -1,12 +1,12 @@
 // Static Folio assets only. No document store access and no runtime URL cache.
 // The build inserts the exact version and SHA-256 of every application resource.
-const build="4eb07645ee55d92c619a5961"
+const build="9c52293a711a3f0e152ee16d"
 const digests={
-  "index.html": "b83d176cae45081bf3ab743b5bbd5fcb9c23e5199d77ecef9ee17161aa9dc45f",
-  "it/index.html": "a8484f7e8975e5f7bf39805c8dae74a49325febc9f038581079cb7d99aa8d576",
-  "fr/index.html": "3d49be37b5657787e2a4971e913fc8328b2dab4d8f8b63d9c82cd61291b60abe",
-  "de/index.html": "f4c4deea9a58024cc392398a9fbb1f7e2946cc2e633fc99793cab083dbf88c8b",
-  "es/index.html": "04e93f736c4aadc3dcd26b43f2ff0a79537286e4609af29359ac21fd31ad8908",
+  "index.html": "b89d2440c328f298bebd7e3057f04a93a2dbffd4a0c7d72a51ced77128a07a33",
+  "it/index.html": "172c1608f2775ee3cb1a917f02df7e763bb40f40e1f13c476b2d62674f75e049",
+  "fr/index.html": "187c14aa0f0ee6ed31555651914971491cc2a996d0da2014701fba22c42de13c",
+  "de/index.html": "df5d4319403a56f78aa4e72e0cf0a99ecf80556f42d514664500ff449795e907",
+  "es/index.html": "a41ebd72bb6cb7c2f62254c04b11201045f554766232b9996863b9e3c65a3893",
   "manifest.webmanifest": "ae67462331e0afe1bd547d6dbb203291902d5ba23171d0fd436097a06428caa0",
   "apple-touch-icon.png": "db0f1f2deda8452967391a3bba35470c4682a3c24530d3e59eed2e7440f10424",
   "icon-192.png": "4eb7d7fa217f442b767785397d72926bc6e2c6391230d6c1d50d0207e6d5ed26",
@@ -17,7 +17,8 @@ const digests={
   "read-00a104df58a51e23.js": "00a104df58a51e23feddcdfd16389b0736225b2f87f92a94692726a375f9160b",
   "ocr-56bfc00ab632317c.js": "56bfc00ab632317c01a079988e65f3b4ec60d6cbe2c37ba79c6649d774d74c23",
   "places-cb0d9ba689de9482.js": "cb0d9ba689de9482d57028207129167e44659733d49ac07ecd20421ef1f19225",
-  "editor-2492caf81c2dbf16.js": "2492caf81c2dbf16ab09647dffa81521b3f70435c237434e4a1f0670e5fbc900"
+  "welcome-9ce640f2d315d8a1.js": "9ce640f2d315d8a1833ac42bdd1e28fba4af964a5e171c005e594b01c68604a2",
+  "editor-425832ceddffc1a7.js": "425832ceddffc1a7e3859f8710bf37698e95fc3ca2d89d7020a759d6ea658078"
 }
 const base=self.registration.scope
 if(new URL(base).pathname!=='/folio/')throw Error('Unexpected Folio scope')
@@ -28,6 +29,28 @@ const cacheName=prefix+build
 const url=file=>new URL(file.replace(/(^|\/)index\.html$/,'$1'),base).href
 const files=Object.keys(digests)
 const allowed=new Set(files.map(url))
+// Kept outside the verified core. The gallery must never block activation.
+const images={"showcase/hero-1440-13af94464f49.avif":"13af94464f498ffd026824a00890048cbb6654deeab2a53637357beae8d61107","showcase/hero-1440-209e14235e2a.webp":"209e14235e2aeba7a71eb08312fe2a477c5d1dda8bfb8dc576c47d474ae99934","showcase/hero-640-2508b17f1696.avif":"2508b17f169603ed2ae8affe23fab1811e9a95d8d684fe8b84803510e4ca7f7d","showcase/hero-640-6138c518e32e.webp":"6138c518e32e15ca8e69a64377bb8f76cd7516c79b3be09c9940d2d613819c52","showcase/hero-960-e9fa44fb55a0.avif":"e9fa44fb55a089747ff62003bce477e3ed026417560761c51cf45fed8379c0e6","showcase/hero-960-8f0854b903ba.webp":"8f0854b903baa8008acfae25e7aa9b4b1a37d60a9b26bef77aef533aaa1e267a","showcase/mobile-1192-87a8995bd6b6.avif":"87a8995bd6b6ea9ff6282450219b92e044af9192312e9c66425fd0fdc4ec0c2f","showcase/mobile-1192-dbe8fa26bdcb.webp":"dbe8fa26bdcb94ee4b84d6807502aa617e8941ecc2439072b3b9e181671e3677","showcase/mobile-640-eb2b186e7d0d.avif":"eb2b186e7d0d742dbb7f2b19275b24e22fc05ed7bdf2d564560049b1636a2a26","showcase/mobile-640-f28c70d4bcf8.webp":"f28c70d4bcf8eab578669ab48fc3fef15c130ea87479ae09867d28d94493184e","showcase/mobile-960-864d05efdb3c.avif":"864d05efdb3cfdbce04d41dc0893eea59bc9d31999c8fe1d6c4404e8edbdf540","showcase/mobile-960-0c218e4628cc.webp":"0c218e4628cc34b855902194d9aebf929c35383bbceff908676219dd7660bd64","showcase/privacy-1344-5adf6af0df87.avif":"5adf6af0df87a81a42164db9ab207d272224fc81aaa9d998db2f4d5edf468783","showcase/privacy-1344-a859de791187.webp":"a859de7911873c31439e79ab2a1b1b2903b1dcd22aaa27ed7dacd0e6e86f9dbc","showcase/privacy-640-41f21896b0f5.avif":"41f21896b0f57e086e3e08b5c248f43a22d042e43aade18126897d70f7277a18","showcase/privacy-640-7f79bebca699.webp":"7f79bebca6996260c5ea600f0755305e3c7be367f5d263dc8230d89546229138","showcase/privacy-960-ccddf12a4bfd.avif":"ccddf12a4bfd01a5959686969f4945f0aed17c49f1f4de9420be89c7dd007c6e","showcase/privacy-960-74831d875491.webp":"74831d8754911e83894ef4b2561a13caac556a8ac5bd6c99146dcda094a2d625","showcase/amsterdam-1aa695588f43.avif":"1aa695588f43e03491be365e7a28c2645618a261045055b9e5220bc415bac110","showcase/amsterdam-17cd6d1eec53.webp":"17cd6d1eec53b73509fcd8fea20bfba5fb641b61dfc5059172eb735dd81f53e8","showcase/arcade-c103a8634e3f.avif":"c103a8634e3f7739b4aba103105ce0401a0cd75bcb6bae73bef78629b4a429b0","showcase/arcade-cb326f1a4c26.webp":"cb326f1a4c269e4f7a91f81858ef0b4f05725a06c46eb8fa15a22c763c07cb4e","showcase/atelier-ee15a5b01cae.avif":"ee15a5b01cae566766996c222985fd17ab9bdcff17ff40a484c1923cce5046d4","showcase/atelier-de45a995f174.webp":"de45a995f174589c026d4f4147b8b8951ede1f67b32d95c0e40ecb0381f461aa","showcase/copenhagen-322d5ec21edb.avif":"322d5ec21edbffa1daf39926e8110b25f5e6836be8cd6e45717f4145c5832c55","showcase/copenhagen-f8436d51cd89.webp":"f8436d51cd89bc1216446817c899a389ac26ce06d1a28fe879dfeded7de200e6","showcase/couture-9109c326c171.avif":"9109c326c171c37567633dc05cd6b0866187880f1388b9ada8fc3e745c21eaa0","showcase/couture-c770c3681ec5.webp":"c770c3681ec534a519dce35a0ae21e2bd13d3f5a37f4910d569f6584afabfed3","showcase/industrial-a5740b25bb51.avif":"a5740b25bb5179f287f06e1704277d86ef76cbe645a65c8f4a082c255e738ea9","showcase/industrial-5aa2c0e4341a.webp":"5aa2c0e4341ae3c3f8a233dcba0cf4343c01ec71d4f8d11d0d8366fb88e4d195","showcase/liberty-94eed8dad7e7.avif":"94eed8dad7e7629ba9d7e6f3b462cd70a337e0924ab021b58812af5ae172bea6","showcase/liberty-3d45dac2293f.webp":"3d45dac2293fee3fca8c78c30756f5713d319dd703028b86534207022fe31aad","showcase/londra-64b6be0770d7.avif":"64b6be0770d794777f21577dab703db81140ca8579d19a1f8a0fff0b2750b771","showcase/londra-4e90c43690f7.webp":"4e90c43690f7c8673789b86834566c2d75c7f7fa75680a8c74c2b407e1e3f641","showcase/milano-c08204a8f0c7.avif":"c08204a8f0c798cabc9197815330e27f2a10e8e128d33a168f7b4f7995944ca8","showcase/milano-04cbdd602e5f.webp":"04cbdd602e5fb7290fe6d9b991ebea961b85093612a6783341416d06355fc90c","showcase/nordic-b879e8a76e2e.avif":"b879e8a76e2e610c1466c4b1f71a073007392d1216c64169c583a7ba9e444bd7","showcase/nordic-e75a63316e92.webp":"e75a63316e9202effeaffb7c1c88d977e7012f8895bd44c3c77088325925e03c","showcase/pride-875c90df9cb0.avif":"875c90df9cb0817db341946baa7acea0bbccaa04d7983672ae124ee3bc8bca0d","showcase/pride-3b895118d506.webp":"3b895118d50694ff3b3d8985703386418b5c57ef430e65aaf60a832a86c9ad8b","showcase/punk-cc2bba9b235e.avif":"cc2bba9b235ea08e75dd1b2ecfeb1822334781897009c3d0663ad151d890a521","showcase/punk-04c466912fcd.webp":"04c466912fcdbed135e6c24756054de346ca9900199d59ccd124ed3654d1b0d7","showcase/roma-dda319a89fa3.avif":"dda319a89fa31eb6d877e329f2fad7f0ee19c1e117f11ccb737fcd6daf500c3f","showcase/roma-350d2ddabc29.webp":"350d2ddabc295b6c94d9a794ce69b8dbfbcb5ea5ce3310bc27fb611febc45873","showcase/scholar-0055670cb837.avif":"0055670cb837a4ddc50f522ec03c3f9899e8957f5c39cce5a840e580d1d10954","showcase/scholar-ac91125068e5.webp":"ac91125068e5fe0e758df046258ee5ffcd1634ea4a8bcb2c2925960b0c4d9803","showcase/zen-18b4b8e7762e.avif":"18b4b8e7762e72b5d9c39c824b70237984e2321a0af125586d48f328793f2cc7","showcase/zen-9d04f6bb878a.webp":"9d04f6bb878a6ff01a5baadc8b2bcea6c88792d7e15dba4b4301476ce00c9ec6","showcase/zurich-8fe67ee5ea19.avif":"8fe67ee5ea190eb4148d95f0fe8b0bfb624c9a66a77e62bc48859d51209a5f1c","showcase/zurich-7a9e1c018aaa.webp":"7a9e1c018aaa31444b2dcd1e9fb8a36a2e20cf486af26836c8c4e809dc5d72b2","showcase/inter-a2e46a1e7f98.woff2":"a2e46a1e7f9840d0f73f82010cb9acc0dd4e625de19e29b5b0ecf7ad14d27750","showcase/signature-dfd81cd47c5f.png":"dfd81cd47c5f05f04b0776cee9e3007e0370ec43c789aa180fbb40eea2d0d8d7"}
+const gallery=new Map(Object.keys(images).map(name=>[url(name),images[name]]))
+const artPrefix='folio-art:'+base+':',artName=artPrefix+build
+const inFlight=new Map()
+async function picture(address,seen=false){
+  if(inFlight.has(address))return (await inFlight.get(address)).clone()
+  const pending=(async()=>{
+    const cache=await caches.open(artName)
+    const old=await cache.match(address)
+    if(old)return old
+    const response=await fetch(address,{cache:seen?'force-cache':'default',credentials:'omit',mode:'same-origin',redirect:'error',referrerPolicy:'no-referrer'})
+    if(!response.ok)return response
+    const data=await response.clone().arrayBuffer()
+    const digest=new Uint8Array(await crypto.subtle.digest('SHA-256',data))
+    if(Array.from(digest,x=>x.toString(16).padStart(2,'0')).join('')!==gallery.get(address))return Response.error()
+    try{await cache.put(address,response.clone())}catch{}
+    return response
+  })()
+  inFlight.set(address,pending)
+  try{return (await pending).clone()}finally{inFlight.delete(address)}
+}
 
 async function populate(){
   if(!build||!digests['index.html'])throw Error('Unbuilt worker')
@@ -37,7 +60,7 @@ async function populate(){
   for(const file of files){
     const address=url(file)
     const fingerprinted=/^[a-z]+-[a-f0-9]{16}\.js$/.test(file)
-    const response=await fetch(address,{cache:fingerprinted?'default':'reload',credentials:'omit',mode:'same-origin',redirect:'error',referrerPolicy:'no-referrer'})
+    const response=await fetch(address,{cache:fingerprinted?'force-cache':'reload',credentials:'omit',mode:'same-origin',redirect:'error',referrerPolicy:'no-referrer'})
     if(response.status!==200)throw Error('Unavailable resource')
     const bytes=await response.arrayBuffer()
     const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
@@ -66,6 +89,7 @@ self.addEventListener('activate',event=>{
   event.waitUntil((async()=>{
     const names=await caches.keys()
     for(const name of names){
+      if(name.startsWith(artPrefix)&&name!==artName&&/^[a-f0-9]{24}$/.test(name.slice(artPrefix.length)))await caches.delete(name)
       if(name.startsWith(prefix)&&name!==cacheName&&/^[a-f0-9]{24}$/.test(name.slice(prefix.length)))await caches.delete(name)
     }
     await self.clients.claim()
@@ -78,6 +102,10 @@ self.addEventListener('fetch',event=>{
   if(request.mode==='navigate')address.search=''
   if(request.mode==='navigate')address.pathname=address.pathname.replace(/\/index\.html$/,'/')
   const key=address.href
+  if(gallery.has(key)&&['image','font'].includes(request.destination)){
+    event.respondWith(picture(key).catch(()=>Response.error()))
+    return
+  }
   if(!allowed.has(key))return
   event.respondWith((async()=>{
     // If device storage was evicted, allow a normal load to repair the shell.
@@ -88,6 +116,11 @@ self.addEventListener('fetch',event=>{
 })
 self.addEventListener('message',event=>{
   const action=event.data?.type,port=event.ports?.[0]
+  if(action==='FOLIO_ART'&&Array.isArray(event.data.paths)){
+    const seen=new Set(event.data.paths.slice(0,gallery.size).filter(p=>gallery.has(p)))
+    event.waitUntil((async()=>{for(const p of seen)try{await picture(p,true)}catch{}})())
+    return
+  }
   if(action==='FOLIO_ACTIVATE'){
     event.waitUntil(self.skipWaiting())
     return
