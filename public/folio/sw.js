@@ -1,12 +1,12 @@
 // Static Folio assets only. No document store access and no runtime URL cache.
 // The build inserts the exact version and SHA-256 of every application resource.
-const build="3e6691f5862515c21bef18d6"
+const build="af4e63e93951d5c3dca57fac"
 const digests={
-  "index.html": "62d1c4ee7de0b894004dbc3a77c3b87845d9e219c60f55597b6badcdf967b582",
-  "it/index.html": "20288957030ee4659f6cc55567e92c81205ccef0f6dec6cf1f52bc76e5793295",
-  "fr/index.html": "2aeec23716d6388b528ca48974d4bb23ea5b046ed81a4dfd81ffa308bbd5e4fd",
-  "de/index.html": "4f9f1c159aa4e51176c4923db00828a613906d014d04eee40789ddb41e66748b",
-  "es/index.html": "79e477cf6ed45718e8093274a92a08869dac4fe7f007918d8b8dd25e10bb4be4",
+  "index.html": "c6cdc0e324f6a8ca83fbf7ecf7ece9b33bdd69d4ecdcb7902457c28dda4c25ea",
+  "it/index.html": "3f976d79706ea3fdedb5bfbfe8d151b0b2be8c7426ac98535f1f30937985af81",
+  "fr/index.html": "dd0e10fd8e86c8ad214a1c9c85092bdb740da2681dfe1c02c9c1d3e948d2a1d6",
+  "de/index.html": "63581f66c4da1ca0070d8de6908087a1892047dfaecdd0bc744805fb464bc561",
+  "es/index.html": "b4da91e99793f746cc68198a3a201e61a62e39e48195aa61210fb1acd72495e5",
   "manifest.webmanifest": "ae67462331e0afe1bd547d6dbb203291902d5ba23171d0fd436097a06428caa0",
   "apple-touch-icon.png": "0554762750e83ee96536a29dc124b4b5214fcf1d3d10153015785d1a1dc4c743",
   "icon-192.png": "17fbf6e5768055574003d2b19e7a2dd66f27ae946b9772cdd3a322b2e52e0bbd",
@@ -18,7 +18,7 @@ const digests={
   "ocr-56bfc00ab632317c.js": "56bfc00ab632317c01a079988e65f3b4ec60d6cbe2c37ba79c6649d774d74c23",
   "places-cb0d9ba689de9482.js": "cb0d9ba689de9482d57028207129167e44659733d49ac07ecd20421ef1f19225",
   "welcome-44302a66079c859e.js": "44302a66079c859e5d19c6fb0e6f4fc6f7d4796314ce90bb1d4c4d192433fbed",
-  "editor-0fe8fac20b658952.js": "0fe8fac20b65895269907087516792be20cf097170e9cf49ac9ad4fbaa81c374"
+  "editor-a5ba56172e6e3847.js": "a5ba56172e6e3847865708a61ced294bf0dbf84c72de13eeec2834c62bbb34e1"
 }
 const base=self.registration.scope
 if(new URL(base).pathname!=='/folio/')throw Error('Unexpected Folio scope')
