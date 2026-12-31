@@ -1,17 +1,17 @@
 // Static Folio assets only. No document store access and no runtime URL cache.
 // The build inserts the exact version and SHA-256 of every application resource.
-const build="b40e8af6488a8e43f12bfb84"
+const build="2fa4f5e99c8825693e9fdc3c"
 const digests={
-  "privacy/index.html": "16775e76f8b749be9215a371f60b0b8ecc62f37dcb2998f83b9c4e7e124de7a7",
-  "index.html": "b3551b4517177d851ad7b2eced52adc79a640804d6c6aad62ebc375190d7a69d",
-  "it/privacy/index.html": "672095fab374f359e4d099592779dd92537c0c5914e3563f75a4d97e1d32ef15",
-  "it/index.html": "b2d10f95a3eff1f7a2d166ff5a68ad7a33cbfc1258aa7234c6eb5692ff611c00",
-  "fr/privacy/index.html": "18ff2d910e9f55d72e94f8526ed7405abe8ca324b6198e2796f9581a62559526",
-  "fr/index.html": "534c0fce7a0c2eafbf9e78992c9a0f178b1fa8ce6ad0e443e34dd72917688335",
-  "de/privacy/index.html": "b807d5993b927c4640d5ce824f31a05c3c6e244e493f44acc318c0ec0add99ea",
-  "de/index.html": "4506059bab902652c82c8c72a9a08398ee603dae7f0be40febdf7969cd3279c9",
-  "es/privacy/index.html": "67542511407d12cca1d4b166f3aa67adeaf2598b050c6468831893bda6a8dd9a",
-  "es/index.html": "b76c75e7ced7f400943bdf01a13a7b3f4ca45ccc8906caf8535ee438e10686b0",
+  "privacy/index.html": "be2651715b9e845cafdf0d2efd1c97f354b974a2a578e8b51529364972b27f41",
+  "index.html": "0ea4088d5c4df6511bdded746e875c413eb4ed2b763954632b41fff94639253a",
+  "it/privacy/index.html": "2dfcdd94d4a95e2c1d43c1a5e88d76a281504a1ef81c68a08cb29260159e83b7",
+  "it/index.html": "515fadc04ac1021f6e912bade3e276ec84d674fd9436e65788e5ceba0719dcd8",
+  "fr/privacy/index.html": "ee554001d0da76ad66b66687447c8c6a3ad0bedb0e07cc89b5f0c8f900b9a09b",
+  "fr/index.html": "18dcb91df5dc99b2aa096d29848ed185a83d5d0f7f969be02bba2ff89e73c478",
+  "de/privacy/index.html": "0cbc71c3ca6a3806a9bc47e9c8ce50d3b6327bc5daa312e023e7c56b93df560a",
+  "de/index.html": "0d8f32585b403f5eefc9cf2ae3941aa676a0b87c31547927710bebdd0d54bea4",
+  "es/privacy/index.html": "bf86a13138347cc7b36906bed37753aac88471dfbeced7036508ca875ad1d724",
+  "es/index.html": "e9692bf81b9198ea2c5801e6c20e188e046a47b83a4536aa432d144da44b6e7c",
   "manifest.webmanifest": "ae67462331e0afe1bd547d6dbb203291902d5ba23171d0fd436097a06428caa0",
   "apple-touch-icon.png": "0554762750e83ee96536a29dc124b4b5214fcf1d3d10153015785d1a1dc4c743",
   "icon-192.png": "17fbf6e5768055574003d2b19e7a2dd66f27ae946b9772cdd3a322b2e52e0bbd",
@@ -25,6 +25,20 @@ const digests={
   "fonts-8c326ff072edf694.js": "8c326ff072edf69479fff334e9a45e870569fac43f9ab9abe74ba09c3495d66b",
   "welcome-f07a45624b59db34.js": "f07a45624b59db3498b222beb8a0c9aaa1336e47e390cfce1bd0fa9e6edeee14",
   "editor-9e9265536f6b4394.js": "9e9265536f6b4394d19cbe0acb151e383cda1d5fa7b06ef6875cac06ff7b6d87"
+}
+// Cloudflare consumes the two email-protection directives. Pin that exact
+// HTML response as well, without modifying or normalizing fetched content.
+const edgeDigests={
+  "privacy/index.html": "dc59eb62bcd8ba3c10fa5340a6ad16e849e2e972bd3d22cef63b288369a64a00",
+  "index.html": "1758521080fc0f4f3d15a3a0c8c3fa1ef58383c119c198be675674d963ebd2b0",
+  "it/privacy/index.html": "5d4e77a480bf94617fea017b6db857acff24e10fbd80b205b7eb716fe2245fb0",
+  "it/index.html": "2f7dd0a165bc718eca6ec57e12fdd3b5752170f0954fbed31b76341e12aca11f",
+  "fr/privacy/index.html": "f2fa57ad9c48b9dd8e44583c59a472d1b90d267973e8d9aad33ae4a5103a0290",
+  "fr/index.html": "2d8514910b93b8f7dd943cbb6d555a688efc488872cae53e53089d1b3df82583",
+  "de/privacy/index.html": "f238286d0d29d74563205c2e79da8a6ad3db2f5e7a4a9d25cc21217404b9bb3f",
+  "de/index.html": "539f4ea021fa4c32b369a46fd3f31352c7eadc4eca1582a2409d2ba1390cdb9a",
+  "es/privacy/index.html": "671d449d748896e12f3511120d70293d1970e3d19b059a209bc63d9d29787780",
+  "es/index.html": "cbd3fd0f41b93a6ebdc30ee6d47a881e6f1cf08e7ec735120738a1cd96ccaff0"
 }
 const base=self.registration.scope
 if(new URL(base).pathname!=='/folio/')throw Error('Unexpected Folio scope')
@@ -70,7 +84,8 @@ async function populate(){
     if(response.status!==200)throw Error('Unavailable resource')
     const bytes=await response.arrayBuffer()
     const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
-    if(Array.from(hash,n=>n.toString(16).padStart(2,'0')).join('')!==digests[file])throw Error('Incomplete release')
+    const digest=Array.from(hash,n=>n.toString(16).padStart(2,'0')).join('')
+    if(digest!==digests[file]&&digest!==edgeDigests[file])throw Error('Incomplete release')
     // Store the verified response with its original headers (incl. CSP).
     const headers=new Headers(response.headers)
     for(const key of ['content-encoding','content-length','vary'])headers.delete(key)
