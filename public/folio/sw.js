@@ -1,24 +1,30 @@
 // Static Folio assets only. No document store access and no runtime URL cache.
 // The build inserts the exact version and SHA-256 of every application resource.
-const build="03f4549276407934b291dcba"
+const build="b40e8af6488a8e43f12bfb84"
 const digests={
-  "index.html": "a6b7782d75a1315d249e1ffc3e87a5c67d3c673d713203f8fa7b175d724e0f45",
-  "it/index.html": "ce0e3342da44ab5c958afc2661b8126c376eae25c150003fce46fa70eff391a4",
-  "fr/index.html": "04c67114c0ec5859f255848732249a253afe4c46580ec62789627932a8102c65",
-  "de/index.html": "6e62a7158fcbce12c6f4b42fc2e695f0d0cb650086597dad8ac8cc4fb6b52b9e",
-  "es/index.html": "b9421e70305e6bcbdebb03bb0524b57c1f5569d16fa74c355e29f16f9515af7b",
+  "privacy/index.html": "16775e76f8b749be9215a371f60b0b8ecc62f37dcb2998f83b9c4e7e124de7a7",
+  "index.html": "b3551b4517177d851ad7b2eced52adc79a640804d6c6aad62ebc375190d7a69d",
+  "it/privacy/index.html": "672095fab374f359e4d099592779dd92537c0c5914e3563f75a4d97e1d32ef15",
+  "it/index.html": "b2d10f95a3eff1f7a2d166ff5a68ad7a33cbfc1258aa7234c6eb5692ff611c00",
+  "fr/privacy/index.html": "18ff2d910e9f55d72e94f8526ed7405abe8ca324b6198e2796f9581a62559526",
+  "fr/index.html": "534c0fce7a0c2eafbf9e78992c9a0f178b1fa8ce6ad0e443e34dd72917688335",
+  "de/privacy/index.html": "b807d5993b927c4640d5ce824f31a05c3c6e244e493f44acc318c0ec0add99ea",
+  "de/index.html": "4506059bab902652c82c8c72a9a08398ee603dae7f0be40febdf7969cd3279c9",
+  "es/privacy/index.html": "67542511407d12cca1d4b166f3aa67adeaf2598b050c6468831893bda6a8dd9a",
+  "es/index.html": "b76c75e7ced7f400943bdf01a13a7b3f4ca45ccc8906caf8535ee438e10686b0",
   "manifest.webmanifest": "ae67462331e0afe1bd547d6dbb203291902d5ba23171d0fd436097a06428caa0",
   "apple-touch-icon.png": "0554762750e83ee96536a29dc124b4b5214fcf1d3d10153015785d1a1dc4c743",
   "icon-192.png": "17fbf6e5768055574003d2b19e7a2dd66f27ae946b9772cdd3a322b2e52e0bbd",
   "icon-512.png": "5dd787538d194457cd4af52e90bff0f0f22cc170a131e08c39dbaf47f31e5376",
   "maskable-192.png": "b0b05c6d0ff99915d9e09e012e6ec08e8f4478984f17e02e51f9d53de47b6880",
   "maskable-512.png": "002999421ae8ba7089ecc53a3e2268929e9b9f6980b7fafe093dbd7c10b0e2f1",
-  "print-91aceb5e215c9c10.js": "91aceb5e215c9c10de995eb0982029d91b5ef7d1ae54e290fbc696d9fee1bebb",
-  "read-00a104df58a51e23.js": "00a104df58a51e23feddcdfd16389b0736225b2f87f92a94692726a375f9160b",
+  "print-118dc7e6118d4f7c.js": "118dc7e6118d4f7c1048451b91e83fcabe91d8c3b9cb530ba385d7a4c3cb3d57",
+  "read-2d9b9870ca6ee0fe.js": "2d9b9870ca6ee0fe574a51f48efda33668f80fbb7d7811dccaa94845e82181cd",
   "ocr-56bfc00ab632317c.js": "56bfc00ab632317c01a079988e65f3b4ec60d6cbe2c37ba79c6649d774d74c23",
   "places-cb0d9ba689de9482.js": "cb0d9ba689de9482d57028207129167e44659733d49ac07ecd20421ef1f19225",
-  "welcome-44302a66079c859e.js": "44302a66079c859e5d19c6fb0e6f4fc6f7d4796314ce90bb1d4c4d192433fbed",
-  "editor-5392c67d4f0a5829.js": "5392c67d4f0a58297442a20d60b877010df33ed4ce811563951dee58dd0f7b7e"
+  "fonts-8c326ff072edf694.js": "8c326ff072edf69479fff334e9a45e870569fac43f9ab9abe74ba09c3495d66b",
+  "welcome-f07a45624b59db34.js": "f07a45624b59db3498b222beb8a0c9aaa1336e47e390cfce1bd0fa9e6edeee14",
+  "editor-9e9265536f6b4394.js": "9e9265536f6b4394d19cbe0acb151e383cda1d5fa7b06ef6875cac06ff7b6d87"
 }
 const base=self.registration.scope
 if(new URL(base).pathname!=='/folio/')throw Error('Unexpected Folio scope')
