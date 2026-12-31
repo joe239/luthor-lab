@@ -162,7 +162,7 @@ export default function LabPage() {
                 className="lab-card lab-card--folio lab-reveal lab-reveal--d4"
                 aria-labelledby="card-folio"
               >
-                <span className="lab-status lab-status--beta">Beta</span>
+                <span className="lab-status lab-status--live">Live</span>
                 <h3 id="card-folio" className="lab-card-name">Folio</h3>
                 <p className="lab-card-sub">CV &amp; Cover Letter Builder</p>
                 <p>
