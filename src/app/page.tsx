@@ -14,6 +14,10 @@ const HOME_TITLE = "LUTHOR Lab — Apps, experiments, ideas made real.";
 const HOME_DESCRIPTION =
   "LUTHOR Lab is an independent digital lab creating focused apps and AI-powered tools for real-world problems.";
 const HOME_URL = "https://luthorlab.com/";
+const HOME_SHARE_IMAGE = {
+  url: `${HOME_URL}lab/luthor-lab-og.png`,
+  alt: "The LUTHOR Lab icon, a pixelated ochre L on a charcoal background",
+};
 
 export const metadata: Metadata = {
   icons: LAB_ICONS,
@@ -28,11 +32,13 @@ export const metadata: Metadata = {
     url: HOME_URL,
     type: "website",
     locale: "en_US",
+    images: [{ ...HOME_SHARE_IMAGE, width: 1200, height: 630, type: "image/png" }],
   },
   twitter: {
     card: "summary_large_image",
     title: HOME_TITLE,
     description: HOME_DESCRIPTION,
+    images: [HOME_SHARE_IMAGE],
   },
 };
 
