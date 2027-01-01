@@ -20,7 +20,7 @@ type NonnaStrings = {
   privacyHref: string;
   footerNote: string;
   switcherLabel: string;
-  share: { heading: string; label: string; copied: string; text: string };
+  share: { heading: string; label: string; copied: string; title: string; text: string };
 };
 
 export const NONNA_STRINGS: Record<NonnaLocale, NonnaStrings> = {
@@ -63,6 +63,7 @@ export const NONNA_STRINGS: Record<NonnaLocale, NonnaStrings> = {
       heading: "Tell a friend about Nonna",
       label: "Share Nonna Italia",
       copied: "Copied",
+      title: "Nonna Italia – 100 Sicilian expressions",
       text: "How would Nonna say it? Listen to 100 Sicilian expressions on Nonna Italia, with subtitles in Italian, English and Sicilian.",
     },
   },
@@ -103,6 +104,7 @@ export const NONNA_STRINGS: Record<NonnaLocale, NonnaStrings> = {
       heading: "Presentala ai tuoi amici",
       label: "Condividi Nonna Italia",
       copied: "Copiato",
+      title: "Nonna Italia – 100 espressioni in siciliano",
       text: "Come lo direbbe la nonna? Su Nonna Italia trovi 100 espressioni in dialetto siciliano con sottotitoli in italiano, inglese e siciliano.",
     },
   },

@@ -74,6 +74,7 @@ const SCREENSHOTS = [
 
 const share = {
   copied: "Copied",
+  title: "RiskPRO – A clearer view of risk",
   text: "See how risky a stock or UCITS ETF is, in one clear picture. Free on iPhone and Android.",
   url: "https://luthorlab.com/riskpro",
 };

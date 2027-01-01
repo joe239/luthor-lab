@@ -93,6 +93,7 @@ export default function OndeProduct({ locale }: { locale: OndeLocale }) {
   const [shareLabel, copied, invitation, action] = shareLabels[locale];
   const share = {
     copied,
+    title: locale === "it" ? "Scarica Onde dallo Stretto!" : "Get Onde dallo Stretto!",
     text:
       locale === "it"
         ? "Riscopri la magia di ascoltare le radio italiane come in macchina negli anni ’90. Gratis, senza pubblicità aggiunta e senza registrazione."
