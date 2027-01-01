@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { LAB_ICONS } from "@/components/lab/labIcons";
 
 import {
   AppStoreBadge,
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     canonical: "https://luthorlab.com/riskpro",
   },
   icons: {
-    icon: [{ url: "/favicon.ico", sizes: "any", type: "image/x-icon" }],
+    ...LAB_ICONS,
     apple: [
       {
         url: "https://luthorlab.com/riskpro/apple-icon.png",
@@ -28,7 +29,6 @@ export const metadata: Metadata = {
         type: "image/png",
       },
     ],
-    shortcut: "/favicon.ico",
   },
   openGraph: {
     title: "RiskPRO — An independent risk read on US/EU stocks and UCITS ETFs",
@@ -81,7 +81,7 @@ const share = {
 export default function RiskProPage() {
   return (
     <div className="lab-root">
-      <LabNav />
+      <LabNav mark="ochre" />
 
       <main className="lab-main">
         <header className="lab-hero">

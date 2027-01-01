@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { LAB_ICONS } from "@/components/lab/labIcons";
 
 import {
   LabFooter,
@@ -8,6 +9,7 @@ import {
 } from "@/components/lab/LabChrome";
 
 export const metadata: Metadata = {
+  icons: LAB_ICONS,
   title: "RiskPRO Privacy Policy — LUTHOR Lab",
   description:
     "RiskPRO collects no personal data: no accounts, no analytics, no tracking, no third-party SDKs.",
@@ -34,7 +36,7 @@ const LAST_UPDATED = "13 August 2026";
 export default function RiskProPrivacyPage() {
   return (
     <div className="lab-root">
-      <LabNav />
+      <LabNav mark="ochre" />
 
       <main className="lab-main">
         <div className="lab-wrap">

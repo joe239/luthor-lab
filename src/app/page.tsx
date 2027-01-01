@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { LAB_ICONS } from "@/components/lab/labIcons";
 
 import {
   LabFooter,
@@ -13,6 +14,7 @@ const HOME_DESCRIPTION =
 const HOME_URL = "https://luthorlab.com/";
 
 export const metadata: Metadata = {
+  icons: LAB_ICONS,
   title: HOME_TITLE,
   description: HOME_DESCRIPTION,
   alternates: {
@@ -55,7 +57,7 @@ function ProductIcon({
 export default function LabPage() {
   return (
     <div className="lab-root">
-      <LabNav />
+      <LabNav mark="ochre" />
 
       <main className="lab-main">
         <header className="lab-hero lab-hero--v2">

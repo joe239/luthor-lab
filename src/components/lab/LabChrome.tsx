@@ -8,7 +8,13 @@ export const LAB_CONTACT_EMAIL = "info@luthorlab.com";
 /* Shared chrome for the LUTHOR Lab marketing pages. Pure presentational
    server components — no auth, no Supabase, statically generated. */
 
-export function LabNav({ brandText = "L" }: { brandText?: string } = {}) {
+export function LabNav({
+  brandText = "L",
+  mark,
+}: {
+  brandText?: string;
+  mark?: "ochre" | "accent";
+} = {}) {
   return (
     <nav className="lab-nav">
       <div className="lab-wrap lab-nav-inner">
@@ -19,7 +25,19 @@ export function LabNav({ brandText = "L" }: { brandText?: string } = {}) {
           }
           aria-label="LUTHOR Lab home"
         >
-          {brandText}
+          {mark ? (
+            <svg
+              width="37"
+              height="46"
+              viewBox="-2 -2 37 46"
+              fill={mark === "accent" ? "currentColor" : "#D99B0B"}
+              aria-hidden="true"
+            >
+              <path d="M0 0H10V33H25V42H0Z M27 33H33V42H30V39H27Z" />
+            </svg>
+          ) : (
+            brandText
+          )}
         </Link>
         <span className="lab-nav-spacer" />
       </div>
