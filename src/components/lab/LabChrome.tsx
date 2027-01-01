@@ -28,7 +28,7 @@ export function LabNav({
           {mark === "signed" ? (
             <img
               src="/lab/luthor-lab-q4.svg"
-              width={142}
+              width={154}
               height={46}
               alt="Luthor Lab"
             />
