@@ -44,7 +44,7 @@ const LAST_UPDATED = "13 August 2026";
 export default function NonnaItaliaPrivacyPage() {
   return (
     <div className="lab-root lab-root--paper">
-      <LabNav />
+      <LabNav mark="accent" />
 
       <main className="lab-main">
         <div className="lab-wrap">

@@ -57,7 +57,7 @@ function ProductIcon({
 export default function LabPage() {
   return (
     <div className="lab-root">
-      <LabNav mark="ochre" />
+      <LabNav mark="signed" />
 
       <main className="lab-main">
         <header className="lab-hero lab-hero--v2">

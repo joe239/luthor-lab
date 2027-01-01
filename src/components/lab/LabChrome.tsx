@@ -13,7 +13,7 @@ export function LabNav({
   mark,
 }: {
   brandText?: string;
-  mark?: "ochre" | "accent";
+  mark?: "ochre" | "accent" | "signed";
 } = {}) {
   return (
     <nav className="lab-nav">
@@ -25,7 +25,14 @@ export function LabNav({
           }
           aria-label="LUTHOR Lab home"
         >
-          {mark ? (
+          {mark === "signed" ? (
+            <img
+              src="/lab/luthor-lab-q4.svg"
+              width={130}
+              height={46}
+              alt="Luthor Lab"
+            />
+          ) : mark ? (
             <svg
               width="37"
               height="46"

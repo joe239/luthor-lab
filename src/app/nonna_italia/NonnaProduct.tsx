@@ -31,7 +31,7 @@ export default function NonnaProduct({ locale }: { locale: NonnaLocale }) {
 
   return (
     <div className="lab-root lab-root--nonna">
-      <LabNav />
+      <LabNav mark="accent" />
 
       <main className="lab-main">
         <div className="lab-wrap">
