@@ -29,11 +29,11 @@ export function LabNav({
             <svg
               width="37"
               height="46"
-              viewBox="-2 -2 37 46"
+              viewBox="-3 -9 48 60"
               fill={mark === "accent" ? "currentColor" : "#D99B0B"}
               aria-hidden="true"
             >
-              <path d="M0 0H10V33H25V42H0Z M27 33H33V42H30V39H27Z" />
+              <path d="M0 0H11V33H25V42H0Z M27 33H32V42H30V39H27Z" />
             </svg>
           ) : (
             brandText
