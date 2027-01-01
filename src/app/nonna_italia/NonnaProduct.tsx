@@ -5,7 +5,6 @@ import {
   LabNav,
   LAB_CONTACT_EMAIL,
 } from "@/components/lab/LabChrome";
-import PageShare from "@/components/lab/PageShare";
 import ShareInvite from "@/components/lab/ShareInvite";
 
 import {
@@ -35,14 +34,13 @@ export default function NonnaProduct({ locale }: { locale: NonnaLocale }) {
       <LabNav />
 
       <main className="lab-main">
-        <div className="lab-wrap nonna-tools">
+        <div className="lab-wrap">
           <nav className="nonna-lang" aria-label="Language">
             <span aria-current="page">{t.switcherLabel}</span>
             <a href={NONNA_LOCALE_HREFS[other]}>
               {NONNA_STRINGS[other].switcherLabel}
             </a>
           </nav>
-          <PageShare {...share} />
         </div>
 
         <header className="lab-hero">

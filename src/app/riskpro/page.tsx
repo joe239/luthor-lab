@@ -10,7 +10,6 @@ import {
   RISKPRO_APP_STORE_URL,
   RISKPRO_GOOGLE_PLAY_URL,
 } from "@/components/lab/LabChrome";
-import PageShare from "@/components/lab/PageShare";
 import ShareInvite from "@/components/lab/ShareInvite";
 
 export const metadata: Metadata = {
@@ -85,9 +84,6 @@ export default function RiskProPage() {
       <LabNav />
 
       <main className="lab-main">
-        <div className="lab-wrap">
-          <PageShare {...share} label="Share this page · RiskPRO" />
-        </div>
         <header className="lab-hero">
           <div className="lab-wrap">
             <p className="lab-kicker">LUTHOR Lab</p>
