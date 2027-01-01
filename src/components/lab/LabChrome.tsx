@@ -15,24 +15,17 @@ export function LabNav({
   brandText?: string;
   mark?: "ochre" | "accent" | "signed";
 } = {}) {
+  const signed = mark === "signed";
+  const logoClass = signed ? "lab-logo-mark lab-logo-mark--signed" : "lab-logo-mark";
   return (
     <nav className="lab-nav">
       <div className="lab-wrap lab-nav-inner">
         <Link
           href="/"
-          className={
-            brandText === "L" ? "lab-logo-mark" : "lab-kicker lab-nav-eyebrow"
-          }
+          className={brandText === "L" ? logoClass : "lab-kicker lab-nav-eyebrow"}
           aria-label="LUTHOR Lab home"
         >
-          {mark === "signed" ? (
-            <img
-              src="/lab/luthor-lab-q4.svg"
-              width={154}
-              height={46}
-              alt="Luthor Lab"
-            />
-          ) : mark ? (
+          {mark ? (
             <svg
               width="37"
               height="46"
@@ -48,8 +41,16 @@ export function LabNav({
           ) : (
             brandText
           )}
+          {signed && (
+            <img
+              src="/lab/luthor-lab-signature.svg"
+              width={96}
+              height={46}
+              alt="Luthor Lab"
+            />
+          )}
         </Link>
-        <span className="lab-nav-spacer" />
+        {!signed && <span className="lab-nav-spacer" />}
       </div>
     </nav>
   );
