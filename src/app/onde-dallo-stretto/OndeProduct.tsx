@@ -7,6 +7,7 @@ import {
   LAB_CONTACT_EMAIL,
 } from "@/components/lab/LabChrome";
 import PageShare from "@/components/lab/PageShare";
+import ShareInvite from "@/components/lab/ShareInvite";
 
 import {
   ONDE_APP_STORE_URL,
@@ -17,25 +18,25 @@ import {
 } from "./content";
 import OndeLangSwitcher from "./OndeLangSwitcher";
 
-const shareLabels: Record<OndeLocale, [string, string]> = {
-  it: ["Condividi questa pagina", "Copiato"],
-  en: ["Share this page", "Copied"],
-  ja: ["このページを共有", "コピーしました"],
-  fr: ["Partager cette page", "Copié"],
-  de: ["Diese Seite teilen", "Kopiert"],
-  es: ["Compartir esta página", "Copiado"],
-  pl: ["Udostępnij tę stronę", "Skopiowano"],
-  sl: ["Deli to stran", "Kopirano"],
-  el: ["Κοινοποίηση αυτής της σελίδας", "Αντιγράφηκε"],
-  pt: ["Partilhar esta página", "Copiado"],
-  ro: ["Distribuie această pagină", "Copiat"],
-  hu: ["Oldal megosztása", "Másolva"],
-  cs: ["Sdílet tuto stránku", "Zkopírováno"],
-  sk: ["Zdieľať túto stránku", "Skopírované"],
-  hr: ["Podijeli ovu stranicu", "Kopirano"],
-  zh: ["分享此页面", "已复制"],
-  nl: ["Deze pagina delen", "Gekopieerd"],
-  sv: ["Dela den här sidan", "Kopierat"],
+const shareLabels: Record<OndeLocale, [page: string, copied: string, invitation: string, action: string]> = {
+  it: ["Condividi questa pagina", "Copiato", "Non tenerla solo per te", "Condividi Onde"],
+  en: ["Share this page", "Copied", "Don’t keep it to yourself", "Share Onde"],
+  ja: ["このページを共有", "コピーしました", "友だちにも教えよう", "Ondeをシェア"],
+  fr: ["Partager cette page", "Copié", "Parlez-en à vos amis", "Partager Onde"],
+  de: ["Diese Seite teilen", "Kopiert", "Sag es deinen Freunden", "Onde teilen"],
+  es: ["Compartir esta página", "Copiado", "Cuéntaselo a tus amigos", "Compartir Onde"],
+  pl: ["Udostępnij tę stronę", "Skopiowano", "Powiedz znajomym", "Udostępnij Onde"],
+  sl: ["Deli to stran", "Kopirano", "Povej prijateljem", "Deli Onde"],
+  el: ["Κοινοποίηση αυτής της σελίδας", "Αντιγράφηκε", "Πες το στους φίλους σου", "Κοινοποίηση του Onde"],
+  pt: ["Partilhar esta página", "Copiado", "Conta aos teus amigos", "Partilhar Onde"],
+  ro: ["Distribuie această pagină", "Copiat", "Spune-le și prietenilor", "Distribuie Onde"],
+  hu: ["Oldal megosztása", "Másolva", "Szólj a barátaidnak", "Az Onde megosztása"],
+  cs: ["Sdílet tuto stránku", "Zkopírováno", "Řekni o ní přátelům", "Sdílet Onde"],
+  sk: ["Zdieľať túto stránku", "Skopírované", "Povedz o nej priateľom", "Zdieľať Onde"],
+  hr: ["Podijeli ovu stranicu", "Kopirano", "Reci prijateljima", "Podijeli Onde"],
+  zh: ["分享此页面", "已复制", "和朋友一起听", "分享 Onde"],
+  nl: ["Deze pagina delen", "Gekopieerd", "Vertel het je vrienden", "Onde delen"],
+  sv: ["Dela den här sidan", "Kopierat", "Tipsa dina vänner", "Dela Onde"],
 };
 
 /** Render light **bold** markers from content strings. */
@@ -89,7 +90,15 @@ function CarplayShot({ alt }: { alt: string }) {
 
 export default function OndeProduct({ locale }: { locale: OndeLocale }) {
   const t = ONDE_STRINGS[locale];
-  const [shareLabel, copied] = shareLabels[locale];
+  const [shareLabel, copied, invitation, action] = shareLabels[locale];
+  const share = {
+    copied,
+    text:
+      locale === "it"
+        ? "Riscopri la magia di ascoltare le radio italiane come in macchina negli anni ’90. Gratis, senza pubblicità aggiunta e senza registrazione."
+        : "Tune Italian radio the way you would on a ’90s car stereo. Free, with no added ads and no sign-up.",
+    url: "https://luthorlab.com/onde-dallo-stretto/",
+  };
   const leadParas = Array.isArray(t.lead) ? t.lead : [t.lead];
   const sections = t.sections?.filter(
     (s) => s.title || s.paragraphs.length > 0 || (s.bullets?.length ?? 0) > 0,
@@ -102,16 +111,7 @@ export default function OndeProduct({ locale }: { locale: OndeLocale }) {
 
       <main className="lab-main">
         <div className="lab-wrap">
-          <PageShare
-            label={`${shareLabel} · Onde dallo Stretto`}
-            copied={copied}
-            text={
-              locale === "it"
-                ? "Riscopri la magia di ascoltare le radio italiane come in macchina negli anni ’90. Gratis, senza pubblicità aggiunta e senza registrazione."
-                : "Tune Italian radio the way you would on a ’90s car stereo. Free, with no added ads and no sign-up."
-            }
-            url="https://luthorlab.com/onde-dallo-stretto/"
-          >
+          <PageShare {...share} label={`${shareLabel} · Onde dallo Stretto`}>
             <OndeLangSwitcher current={locale} />
           </PageShare>
         </div>
@@ -144,6 +144,7 @@ export default function OndeProduct({ locale }: { locale: OndeLocale }) {
             <div className="onde-skyline-store">
               <StoreButtons getApple={t.getApple} getGoogle={t.getGoogle} />
             </div>
+            <ShareInvite heading={invitation} message={{ ...share, label: action }} art="radio" />
           </div>
         </header>
 

@@ -11,6 +11,7 @@ import {
   RISKPRO_GOOGLE_PLAY_URL,
 } from "@/components/lab/LabChrome";
 import PageShare from "@/components/lab/PageShare";
+import ShareInvite from "@/components/lab/ShareInvite";
 
 export const metadata: Metadata = {
   title: "RiskPRO — An independent risk read on US/EU stocks and UCITS ETFs",
@@ -71,6 +72,12 @@ const SCREENSHOTS = [
   },
 ];
 
+const share = {
+  copied: "Copied",
+  text: "See how risky a stock or UCITS ETF is, in one clear picture. Free on iPhone and Android.",
+  url: "https://luthorlab.com/riskpro",
+};
+
 export default function RiskProPage() {
   return (
     <div className="lab-root">
@@ -78,12 +85,7 @@ export default function RiskProPage() {
 
       <main className="lab-main">
         <div className="lab-wrap">
-          <PageShare
-            label="Share this page · RiskPRO"
-            copied="Copied"
-            text="See how risky a stock or UCITS ETF is, in one clear picture. Free on iPhone and Android."
-            url="https://luthorlab.com/riskpro"
-          />
+          <PageShare {...share} label="Share this page · RiskPRO" />
         </div>
         <header className="lab-hero">
           <div className="lab-wrap">
@@ -120,6 +122,11 @@ export default function RiskProPage() {
               <AppStoreBadge storeUrl={RISKPRO_APP_STORE_URL} />
               <GooglePlayBadge storeUrl={RISKPRO_GOOGLE_PLAY_URL} />
             </div>
+            <ShareInvite
+              heading="Tell a fellow investor"
+              message={{ ...share, label: "Share RiskPRO" }}
+              art="chart"
+            />
           </div>
         </section>
       </main>

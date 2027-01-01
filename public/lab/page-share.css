@@ -1,5 +1,9 @@
-.lab-root .lab-page-share {
+.lab-root .lab-page-share,
+.lab-root .lab-share-invite {
   --accent: var(--green);
+}
+
+.lab-root .lab-page-share {
   max-width: 22rem;
   margin-left: auto;
   display: flex;
@@ -9,6 +13,7 @@
   column-gap: 8px;
 }
 
+.lab-root--onde .lab-share-invite,
 .lab-root--onde .lab-page-share {
   --accent: var(--onde-amber);
 }
@@ -60,4 +65,157 @@
 
 .onde-langs + .lab-page-share-link {
   margin-top: 18px;
+}
+
+/* The small shortcut sits on the existing language line. */
+.nonna-tools {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+
+.lab-root--nonna .lab-share-invite,
+.lab-root--nonna .lab-page-share {
+  --accent: var(--nonna-accent);
+}
+
+.lab-root--nonna .nonna-tools .lab-page-share {
+  position: relative;
+  width: 44px;
+}
+
+.nonna-tools .lab-page-share-status {
+  position: absolute;
+  top: 30px;
+  right: 100%;
+  transform: translateY(-50%);
+  height: auto;
+}
+
+.nonna-tools .lab-page-share-button {
+  border-radius: 10px;
+}
+
+.lab-share-icon {
+  width: 26px;
+  height: 26px;
+}
+
+.lab-root--nonna .nonna-tools .lab-page-share-link {
+  flex: 0 0 min(22rem, 100vw - 56px);
+  min-height: 44px;
+  margin-top: 60px;
+}
+
+/* Match the typographic hierarchy of the iOS share row. */
+.lab-root .lab-share-invite {
+  display: grid;
+  grid-template-columns: 1fr minmax(19rem, 30%);
+  align-items: center;
+  gap: 12px 32px;
+  margin-top: 32px;
+}
+
+.lab-root--nonna .lab-share-invite {
+  margin-bottom: 32px;
+}
+
+.lab-root--onde .lab-share-invite {
+  grid-template-columns: 1fr minmax(21rem, 30%);
+}
+
+.lab-share-invite:not(.nonna-invite) .lab-share-art {
+  mask-image: linear-gradient(90deg, #0003, #000 45%, #000 55%, #0003);
+}
+
+.lab-share-invite h2 {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font: 500 13px/1.45 "JetBrains Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+.lab-share-art {
+  flex: 1 1 0;
+  min-width: 0;
+  width: 0;
+  height: 26px;
+  color: var(--accent);
+  opacity: .8;
+}
+
+.lab-root .lab-share-invite .lab-page-share {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  position: relative;
+  max-width: none;
+  margin: 0;
+}
+
+.lab-share-invite .lab-page-share-anchor {
+  width: 100%;
+  height: auto;
+}
+
+.lab-share-invite .lab-page-share-button {
+  position: static;
+  width: 100%;
+  height: auto;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 8px 18px;
+  border-radius: 12px;
+  background: var(--cream-2);
+  color: var(--ink);
+  font: 500 14px/1.5 "JetBrains Mono", monospace;
+  letter-spacing: .025em;
+  text-align: left;
+}
+
+.lab-share-invite .lab-share-icon {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  color: var(--accent);
+}
+
+.lab-share-invite .lab-page-share-status {
+  position: absolute;
+  top: 50%;
+  left: 59px;
+  transform: translateY(-50%);
+  height: auto;
+  color: var(--accent);
+  font: 500 14px/1.5 "JetBrains Mono", monospace;
+  pointer-events: none;
+}
+
+.lab-share-invite .lab-page-share-status:not(:empty) + .lab-page-share-anchor span {
+  visibility: hidden;
+}
+
+.lab-root .lab-share-invite .lab-page-share-link {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 8px;
+}
+
+@media (max-width: 680px) {
+  .lab-root .lab-share-invite {
+    grid-template-columns: 1fr;
+  }
+  .lab-share-invite h2 {
+    gap: 14px;
+    font-size: 12px;
+  }
+}
+
+@media (hover: hover) {
+  .lab-page-share-button:hover {
+    background: color-mix(in srgb, var(--accent) 12%, var(--cream-2));
+    border-radius: 12px;
+  }
 }
