@@ -8,3 +8,15 @@ export const LAB_ICONS = {
     { url: "/lab/luthor-lab-apple.png?v=q4b", sizes: "180x180", type: "image/png" },
   ],
 } satisfies Metadata["icons"];
+
+export function browserFavicon(url: string) {
+  return {
+    icon: [{ url, sizes: "any", type: "image/x-icon" }],
+    shortcut: url,
+  };
+}
+
+export const ONDE_ICONS = {
+  ...browserFavicon("/lab/onde.ico"),
+  apple: LAB_ICONS.apple,
+} satisfies Metadata["icons"];

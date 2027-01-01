@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { LAB_ICONS } from "@/components/lab/labIcons";
+import { browserFavicon } from "@/components/lab/labIcons";
 
 import {
   AppStoreBadge,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     canonical: "https://luthorlab.com/riskpro",
   },
   icons: {
-    ...LAB_ICONS,
+    ...browserFavicon("/lab/riskpro.ico"),
     apple: [
       {
         url: "https://luthorlab.com/riskpro/apple-icon.png",

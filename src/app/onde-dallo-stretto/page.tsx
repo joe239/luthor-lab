@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ONDE_ICONS } from "@/components/lab/labIcons";
 
 import { LabNav } from "@/components/lab/LabChrome";
 
@@ -16,6 +17,7 @@ const GATE_DESCRIPTION =
 const GATE_PREVIEW_DESCRIPTION = "Stanco delle solite playlist? Passa alla radio!";
 
 export const metadata: Metadata = {
+  icons: ONDE_ICONS,
   title: GATE_TITLE,
   description: GATE_DESCRIPTION,
   alternates: {

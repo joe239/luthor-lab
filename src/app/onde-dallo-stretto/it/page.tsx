@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ONDE_ICONS } from "@/components/lab/labIcons";
 
 import {
   ONDE_EN_IT_LANGUAGE_ALTERNATES,
@@ -13,6 +14,7 @@ export const dynamic = "force-static";
 const t = ONDE_STRINGS.it;
 
 export const metadata: Metadata = {
+  icons: ONDE_ICONS,
   title: t.metaTitle,
   description: t.metaDescription,
   alternates: {

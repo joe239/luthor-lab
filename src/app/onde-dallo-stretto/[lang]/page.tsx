@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ONDE_ICONS } from "@/components/lab/labIcons";
 import { notFound } from "next/navigation";
 
 import {
@@ -37,6 +38,7 @@ export async function generateMetadata({
   const t = ONDE_STRINGS[lang];
   const url = `https://luthorlab.com/onde-dallo-stretto/${lang}`;
   return {
+    icons: ONDE_ICONS,
     title: t.metaTitle,
     description: t.metaDescription,
     alternates: {
