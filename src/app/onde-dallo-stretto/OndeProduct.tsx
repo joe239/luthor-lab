@@ -6,6 +6,7 @@ import {
   LabNav,
   LAB_CONTACT_EMAIL,
 } from "@/components/lab/LabChrome";
+import PageShare from "@/components/lab/PageShare";
 
 import {
   ONDE_APP_STORE_URL,
@@ -15,6 +16,27 @@ import {
   type OndeLocale,
 } from "./content";
 import OndeLangSwitcher from "./OndeLangSwitcher";
+
+const shareLabels: Record<OndeLocale, [string, string]> = {
+  it: ["Condividi questa pagina", "Copiato"],
+  en: ["Share this page", "Copied"],
+  ja: ["このページを共有", "コピーしました"],
+  fr: ["Partager cette page", "Copié"],
+  de: ["Diese Seite teilen", "Kopiert"],
+  es: ["Compartir esta página", "Copiado"],
+  pl: ["Udostępnij tę stronę", "Skopiowano"],
+  sl: ["Deli to stran", "Kopirano"],
+  el: ["Κοινοποίηση αυτής της σελίδας", "Αντιγράφηκε"],
+  pt: ["Partilhar esta página", "Copiado"],
+  ro: ["Distribuie această pagină", "Copiat"],
+  hu: ["Oldal megosztása", "Másolva"],
+  cs: ["Sdílet tuto stránku", "Zkopírováno"],
+  sk: ["Zdieľať túto stránku", "Skopírované"],
+  hr: ["Podijeli ovu stranicu", "Kopirano"],
+  zh: ["分享此页面", "已复制"],
+  nl: ["Deze pagina delen", "Gekopieerd"],
+  sv: ["Dela den här sidan", "Kopierat"],
+};
 
 /** Render light **bold** markers from content strings. */
 function richText(text: string): ReactNode {
@@ -67,6 +89,7 @@ function CarplayShot({ alt }: { alt: string }) {
 
 export default function OndeProduct({ locale }: { locale: OndeLocale }) {
   const t = ONDE_STRINGS[locale];
+  const [shareLabel, copied] = shareLabels[locale];
   const leadParas = Array.isArray(t.lead) ? t.lead : [t.lead];
   const sections = t.sections?.filter(
     (s) => s.title || s.paragraphs.length > 0 || (s.bullets?.length ?? 0) > 0,
@@ -79,7 +102,18 @@ export default function OndeProduct({ locale }: { locale: OndeLocale }) {
 
       <main className="lab-main">
         <div className="lab-wrap">
-          <OndeLangSwitcher current={locale} />
+          <PageShare
+            label={`${shareLabel} · Onde dallo Stretto`}
+            copied={copied}
+            text={
+              locale === "it"
+                ? "Riscopri la magia di ascoltare le radio italiane come in macchina negli anni ’90. Gratis, senza pubblicità aggiunta e senza registrazione."
+                : "Tune Italian radio the way you would on a ’90s car stereo. Free, with no added ads and no sign-up."
+            }
+            url="https://luthorlab.com/onde-dallo-stretto/"
+          >
+            <OndeLangSwitcher current={locale} />
+          </PageShare>
         </div>
 
         <header className="lab-hero">

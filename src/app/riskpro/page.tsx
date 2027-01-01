@@ -10,6 +10,7 @@ import {
   RISKPRO_APP_STORE_URL,
   RISKPRO_GOOGLE_PLAY_URL,
 } from "@/components/lab/LabChrome";
+import PageShare from "@/components/lab/PageShare";
 
 export const metadata: Metadata = {
   title: "RiskPRO — An independent risk read on US/EU stocks and UCITS ETFs",
@@ -76,6 +77,14 @@ export default function RiskProPage() {
       <LabNav />
 
       <main className="lab-main">
+        <div className="lab-wrap">
+          <PageShare
+            label="Share this page · RiskPRO"
+            copied="Copied"
+            text="See how risky a stock or UCITS ETF is, in one clear picture. Free on iPhone and Android."
+            url="https://luthorlab.com/riskpro"
+          />
+        </div>
         <header className="lab-hero">
           <div className="lab-wrap">
             <p className="lab-kicker">LUTHOR Lab</p>

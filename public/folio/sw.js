@@ -1,17 +1,17 @@
 // Static Folio assets only. No document store access and no runtime URL cache.
 // The build inserts the exact version and SHA-256 of every application resource.
-const build="f158a71a168f32b6970409df"
+const build="e870130b5de7ac01abe6f98f"
 const digests={
   "privacy/index.html": "25be799001f9975ed040b124fc5b2329dd0491ace22a1834d6a0874e3ecf3acb",
-  "index.html": "38625b8d38f09429d6d02eb2066a0b580f9ed612442bf1eefb0545914ba9febd",
+  "index.html": "ee3be49bbd3d24bcf5d3a6b49a412516976dd11cd8584a9dde74cfabb3db4255",
   "it/privacy/index.html": "415e215a8dfb99bae01e7c088072d9cbea4b06188e7e6e3ab26a88d5d68988c0",
-  "it/index.html": "d42aac58d469bccaf6481fe53c759f6df3663763ef240986038f493266a39ce0",
+  "it/index.html": "ec9823e3dfa4b8ec60e386dc2d8e34c69a7fa18bbd12f3a59bcf914d393f1fc5",
   "fr/privacy/index.html": "3812fe6174c8b2b9780c0d5d8062e1571d2ae61ec1af376d5bbfe46e6ca5f4b2",
-  "fr/index.html": "3ff05cd59589f550a17abf380e8b437baa50e9142e60d8993f465e4e7daa7a28",
+  "fr/index.html": "34a561d9b88c3f5848de9a79e2e3626fe1d1be421d3be07a91b6460209f2a862",
   "de/privacy/index.html": "58de76959bbf140dc62cb248bebd684a8a553d9d5ec6d735ddcfdea74357a87c",
-  "de/index.html": "ab7dba4ad974b9b1e443e8cc992437a1fcef1e70d0933077aa13d76fd80bdd33",
+  "de/index.html": "9bc35543db2f9ed4a6e207c6b67523be8b3c6af9ea9be0f36ba11c3f3093d61b",
   "es/privacy/index.html": "470a4efa4b0b917c47a9990c72957ad7b1808289fd9aa5676422029ee9313f33",
-  "es/index.html": "feafb6573db5850772d3fca543e296e144dd67a716d4cc80bc79eee6799ba334",
+  "es/index.html": "e4dd886b88e484dec3d5bd927063f06fa18830a4f9a724f36c1b870c3f4b4ead",
   "manifest.webmanifest": "ae67462331e0afe1bd547d6dbb203291902d5ba23171d0fd436097a06428caa0",
   "apple-touch-icon.png": "0554762750e83ee96536a29dc124b4b5214fcf1d3d10153015785d1a1dc4c743",
   "icon-192.png": "17fbf6e5768055574003d2b19e7a2dd66f27ae946b9772cdd3a322b2e52e0bbd",
@@ -23,22 +23,22 @@ const digests={
   "ocr-56bfc00ab632317c.js": "56bfc00ab632317c01a079988e65f3b4ec60d6cbe2c37ba79c6649d774d74c23",
   "places-cb0d9ba689de9482.js": "cb0d9ba689de9482d57028207129167e44659733d49ac07ecd20421ef1f19225",
   "fonts-8c326ff072edf694.js": "8c326ff072edf69479fff334e9a45e870569fac43f9ab9abe74ba09c3495d66b",
-  "welcome-d1b346aa67405de0.js": "d1b346aa67405de003e49a49354a0852c8c6dfd686365c8118272364ec1fe02c",
+  "welcome-a30530fb00e7172c.js": "a30530fb00e7172c386265f567ff0c7fe616ea03eb95acf98ed2ff699eb08e1d",
   "editor-3f871598eeaf004c.js": "3f871598eeaf004cba72dfe82d23a6a29a8683cd1eb26c0e249a7fe9e41e5e59"
 }
 // Cloudflare consumes the two email-protection directives. Pin that exact
 // HTML response as well, without modifying or normalizing fetched content.
 const edgeDigests={
   "privacy/index.html": "81ef937c15e628b02e35b451e7c55b0328d4934ea4df53e77a01c633a7789203",
-  "index.html": "1c0652d4a6d380b02a45b4f43ef61b610886285f7f855e8cd7c9e22003a31159",
+  "index.html": "af362cbaa7b9344e79832149d390ace31d42419c3ff757e5eb6a0d4e65868ef6",
   "it/privacy/index.html": "b6a7c6f4ed09a8a43fb3bfbff4f5cec612cf8f72f72cdbd7d8b98f5c5d5ae1e1",
-  "it/index.html": "865c532357d70cd2469832bccf00c71423df6453f2a32d6891ce5864f920d86c",
+  "it/index.html": "2a30eaa84262c07685805b26e0456c8d5acd907781a9360acbf5af90dcd6fcd3",
   "fr/privacy/index.html": "acf2623c42adf3b9b222fe50176e78a284bb181fc22bcac26f7cc67559d11de4",
-  "fr/index.html": "3ba7030e3ba759b40cba52fd990e8b34f623d27285ae937bbd01c6fe35520356",
+  "fr/index.html": "363cfcee9b95674acf70f02320fe03721d00b20ee27a34d39c7a8f13168a3dd3",
   "de/privacy/index.html": "cd8fcdd503bddd90562400815793ecc339152930d93bae76c6bdd104b15a4688",
-  "de/index.html": "41dcc51f70b9b66503ad6391ab2a002f02fee30ca981cc3d33f0a6594dc8fbcf",
+  "de/index.html": "af0bb53e0a8700819694f0ef91e5669fb60c93d1e8e6d79979c3ba69f24ae74d",
   "es/privacy/index.html": "464a4c6672746e0d4edbec536bab5dcdeabdc13e17674d6872711df67dc2dbd3",
-  "es/index.html": "b4576c288ed15747231faf30ae77cc6792577a14deb99541c95d2d90acd3e380"
+  "es/index.html": "b0f3493e0d2f9c269bcf88fdd1e48e765966e9f973d2ddcc5f26c0e364d71612"
 }
 const base=self.registration.scope
 if(new URL(base).pathname!=='/folio/')throw Error('Unexpected Folio scope')
