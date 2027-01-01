@@ -115,7 +115,7 @@ export default function OndeProduct({ locale }: { locale: OndeLocale }) {
 
   return (
     <div className="lab-root lab-root--onde" lang={locale}>
-      <LabNav mark="accent" />
+      <LabNav mark="ochre" />
 
       <main className="lab-main">
         <div className="lab-wrap">

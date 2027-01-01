@@ -52,7 +52,7 @@ export default function OndeDalloStrettoGatePage() {
   return (
     <div className="lab-root lab-root--onde">
       <OndeLocaleRedirect />
-      <LabNav mark="accent" />
+      <LabNav mark="ochre" />
       <main className="lab-main">
         <div className="lab-wrap">
           <p className="onde-lang-gate">Onde dallo Stretto</p>
