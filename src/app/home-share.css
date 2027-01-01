@@ -1,72 +1,3 @@
-/* Only the home has the product grid. Keep these colours local even after
-   a client-side navigation that retains this stylesheet. */
-:is(html, body, .lab-root):has(.lab-cards),
-.lab-root:has(.lab-cards) :is(.lab-main, .lab-footer) {
-  background-image: none;
-}
-
-.lab-root:has(.lab-cards) {
-  --gold: #d99b0b;
-}
-
-.lab-root:has(.lab-cards) .lab-nav {
-  background: var(--dark);
-  backdrop-filter: none;
-}
-
-.lab-root:has(.lab-cards) :is(.lab-kicker, .lab-join-contact a, .lab-footer-links a),
-.lab-footer--share .lab-page-share .lab-page-share-button:hover {
-  color: var(--gold);
-}
-
-.lab-root:has(.lab-cards) .lab-join-contact {
-  color: var(--ink-soft);
-}
-
-.lab-root:has(.lab-cards) .lab-btn--cream:hover {
-  background-color: var(--gold);
-}
-
-.lab-section:has(.lab-cards) {
-  --product-text: #1a1a1a;
-  --product-secondary: #4a4a45;
-  color: var(--product-text);
-  background-color: var(--ink);
-}
-
-.lab-root .lab-section:has(.lab-cards) .lab-kicker,
-.lab-cards .lab-card p {
-  color: var(--product-secondary);
-}
-
-.lab-cards .lab-card {
-  color: var(--product-text);
-  background: #fff;
-  border: 1px solid rgba(26, 26, 26, .10);
-}
-
-.lab-cards .lab-status--live {
-  background-color: var(--gold);
-  color: var(--product-text);
-}
-
-/* Each entire card is a link. Use ochre on its edge so its name retains
-   AA contrast against white on hover and keyboard focus. */
-.lab-cards .lab-card:is(:hover, :focus-visible) {
-  border-color: var(--gold);
-  outline-color: var(--product-text);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, .08);
-}
-
-.lab-cards .lab-card:is(:hover, :focus-visible) .lab-card-name {
-  color: var(--product-text);
-}
-
-.lab-cards .lab-card-icon {
-  mask-image: none;
-  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .08));
-}
-
 .lab-footer.lab-footer--share {
   padding-block: 24px 32px;
 }
@@ -76,7 +7,7 @@
 }
 
 .lab-root .lab-footer--share .lab-page-share {
-  --accent: var(--gold);
+  --accent: #d99b0b;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   margin: 0;
