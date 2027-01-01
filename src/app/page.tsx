@@ -7,6 +7,8 @@ import {
   LabNav,
   LAB_CONTACT_EMAIL,
 } from "@/components/lab/LabChrome";
+import PageShare from "@/components/lab/PageShare";
+import "./home-share.css";
 
 const HOME_TITLE = "LUTHOR Lab — Apps, experiments, ideas made real.";
 const HOME_DESCRIPTION =
@@ -207,7 +209,18 @@ export default function LabPage() {
         </section>
       </main>
 
-      <LabFooter />
+      <LabFooter
+        share={
+          <PageShare
+            showLabel
+            label="Share LUTHOR Lab"
+            copied="Copied"
+            title="LUTHOR Lab"
+            text={HOME_DESCRIPTION}
+            url={HOME_URL}
+          />
+        }
+      />
     </div>
   );
 }

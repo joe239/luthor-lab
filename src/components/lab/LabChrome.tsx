@@ -57,9 +57,9 @@ export function LabNav({
   );
 }
 
-export function LabFooter({ note }: { note?: ReactNode }) {
+export function LabFooter({ note, share }: { note?: ReactNode; share?: ReactNode }) {
   return (
-    <footer className="lab-footer">
+    <footer className={share ? "lab-footer lab-footer--share" : "lab-footer"}>
       <div className="lab-wrap lab-footer-top">
         {note ? (
           <div className="lab-footer-brand">
@@ -71,6 +71,7 @@ export function LabFooter({ note }: { note?: ReactNode }) {
           <a href={`mailto:${LAB_CONTACT_EMAIL}`}>{LAB_CONTACT_EMAIL}</a> · ©
           2026 LUTHOR Lab · Luxembourg
         </p>
+        {share}
       </div>
     </footer>
   );

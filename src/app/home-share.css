@@ -1,0 +1,83 @@
+.lab-footer.lab-footer--share {
+  padding-block: 24px 32px;
+}
+
+.lab-footer--share .lab-footer-top {
+  align-items: center;
+}
+
+.lab-root .lab-footer--share .lab-page-share {
+  --accent: #d99b0b;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+  font: 500 14px/1.5 "JetBrains Mono", monospace;
+  letter-spacing: .025em;
+}
+
+.lab-footer--share .lab-page-share-anchor {
+  grid-area: 1 / 1;
+  width: auto;
+  height: auto;
+}
+
+.lab-footer--share .lab-page-share .lab-page-share-button {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: auto;
+  min-height: 44px;
+  padding: 0;
+  color: var(--ink);
+  background: transparent;
+  white-space: nowrap;
+}
+
+.lab-footer--share .lab-share-icon {
+  width: 24px;
+  height: 24px;
+  color: var(--accent);
+}
+
+.lab-footer--share .lab-page-share-status {
+  grid-area: 1 / 1;
+  align-self: center;
+  margin-left: 35px;
+  top: auto;
+  height: auto;
+  color: var(--accent);
+  font: inherit;
+  pointer-events: none;
+}
+
+.lab-footer--share .lab-page-share-status:not(:empty) + .lab-page-share-anchor span {
+  visibility: hidden;
+}
+
+.lab-footer--share .lab-page-share .lab-page-share-link {
+  /* The manual link can be wider than the button without moving it. */
+  width: min(16rem, 100vw - 56px);
+  justify-self: end;
+  margin-inline-start: -16rem;
+  margin-top: 8px;
+  min-height: 44px;
+  font-size: 16px;
+}
+
+@media (max-width: 670px) {
+  .lab-footer.lab-footer--share {
+    padding-block: 19px 31px;
+  }
+
+  .lab-footer--share .lab-footer-top {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    row-gap: 15px;
+  }
+
+  .lab-footer--share .lab-page-share .lab-page-share-link {
+    justify-self: start;
+    margin-inline: 0 -16rem;
+  }
+}
