@@ -145,7 +145,6 @@ export default function OndeProduct({ locale }: { locale: OndeLocale }) {
             <div className="onde-skyline-store">
               <StoreButtons getApple={t.getApple} getGoogle={t.getGoogle} />
             </div>
-            <ShareInvite heading={invitation} message={{ ...share, label: action }} art="radio" />
           </div>
         </header>
 
@@ -226,6 +225,7 @@ export default function OndeProduct({ locale }: { locale: OndeLocale }) {
             <div className="lab-store">
               <StoreButtons getApple={t.getApple} getGoogle={t.getGoogle} />
             </div>
+            <ShareInvite heading={invitation} message={{ ...share, label: action }} art="radio" />
           </div>
         </section>
       </main>
