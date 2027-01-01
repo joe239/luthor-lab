@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "LUTHOR Lab is an independent digital lab creating focused apps and AI-powered tools for real-world problems.",
   icons: {
-    icon: [{ url: "/favicon.ico?v=q4", sizes: "any", type: "image/x-icon" }],
-    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
-    shortcut: "/favicon.ico?v=q4",
+    icon: [{ url: "/favicon.ico?v=q4b", sizes: "any", type: "image/x-icon" }],
+    apple: [{ url: "/apple-icon.png?v=q4b", sizes: "180x180", type: "image/png" }],
+    shortcut: "/favicon.ico?v=q4b",
   },
 };
 
