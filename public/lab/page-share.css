@@ -213,6 +213,24 @@
   }
 }
 
+@media (min-width: 681px) and (hover: hover) and (pointer: fine) {
+  .lab-root .lab-share-invite {
+    grid-template-columns: minmax(0, 1fr) max-content;
+  }
+
+  .lab-root--onde .lab-share-invite {
+    max-width: 43rem;
+  }
+
+  /* Keep the fallback URL readable without widening the button. */
+  .lab-root .lab-share-invite .lab-page-share-link {
+    width: min(21rem, calc(100vw - 56px));
+    min-width: 0;
+    justify-self: end;
+    margin-inline-start: -21rem;
+  }
+}
+
 @media (hover: hover) {
   .lab-page-share-button:hover {
     background: color-mix(in srgb, var(--accent) 12%, var(--cream-2));

@@ -77,7 +77,7 @@ export default function PageShare({ label, copied, title, text, url, children, s
 
   return (
     <div className="lab-page-share">
-      <link rel="stylesheet" href="/lab/page-share.css?v=2" precedence="product" />
+      <link rel="stylesheet" href="/lab/page-share.css?v=3" precedence="product" />
       <span className="lab-page-share-status" role="status" aria-live="polite">
         {feedback === "copied" ? copied : ""}
       </span>
