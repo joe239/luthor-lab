@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     canonical: "https://luthorlab.com/riskpro",
   },
   icons: {
-    ...browserFavicon("/lab/riskpro.ico"),
+    ...browserFavicon("/lab/riskpro.ico?v=2"),
     apple: [
       {
         url: "https://luthorlab.com/riskpro/apple-icon.png",

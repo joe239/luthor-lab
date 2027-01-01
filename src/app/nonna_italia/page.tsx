@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NONNA_ICONS } from "@/components/lab/labIcons";
 
 import NonnaProduct from "./NonnaProduct";
 import {
@@ -11,6 +12,7 @@ import {
 const t = NONNA_STRINGS.en;
 
 export const metadata: Metadata = {
+  icons: NONNA_ICONS,
   title: t.metaTitle,
   description: t.metaDescription,
   alternates: {

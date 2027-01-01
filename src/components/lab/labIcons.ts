@@ -16,7 +16,12 @@ export function browserFavicon(url: string) {
   };
 }
 
+export const NONNA_ICONS = {
+  ...browserFavicon("/lab/nonna.ico"),
+  apple: [{ url: "/apple-icon.png?v=q4b", sizes: "180x180", type: "image/png" }],
+} satisfies Metadata["icons"];
+
 export const ONDE_ICONS = {
-  ...browserFavicon("/lab/onde.ico"),
+  ...browserFavicon("/lab/onde.ico?v=2"),
   apple: LAB_ICONS.apple,
 } satisfies Metadata["icons"];
