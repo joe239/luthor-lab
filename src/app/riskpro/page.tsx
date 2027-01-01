@@ -81,8 +81,8 @@ const share = {
 
 export default function RiskProPage() {
   return (
-    <div className="lab-root">
-      <LabNav mark="ochre" />
+    <div className="lab-root lab-root--riskpro">
+      <LabNav mark="accent" />
 
       <main className="lab-main">
         <header className="lab-hero">

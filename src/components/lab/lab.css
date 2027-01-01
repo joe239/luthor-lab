@@ -102,6 +102,10 @@
   flex-shrink: 0;
 }
 
+.lab-root--riskpro .lab-logo-mark {
+  color: var(--green);
+}
+
 /* The mark already includes 15px of whitespace on its right edge. */
 .lab-logo-mark--signed {
   align-items: center;
@@ -1608,9 +1612,7 @@ a.onde-lang:hover {
   color: #ebe8de;
 }
 
-/* Header della pagina Nonna: la L nel colore accent dell'app e il
-   kicker bianco — scoped al modificatore, il chrome condiviso di
-   RiskPro/Onde resta oro/verde */
+/* Solo su Nonna Italia la L è azzurra e il kicker è bianco. */
 .lab-root--nonna .lab-logo-mark {
   color: var(--nonna-accent);
 }
