@@ -71,8 +71,6 @@ export default function NonnaProduct({ locale }: { locale: NonnaLocale }) {
               />
             </div>
 
-            <ShareInvite heading={heading} message={share} art="voice" />
-
             {/* Info-screen style: white cards on the pale azure paper. */}
             <div className="nonna-info-band">
               {t.cards.map((card) => (
@@ -96,6 +94,8 @@ export default function NonnaProduct({ locale }: { locale: NonnaLocale }) {
               <AppStoreBadge storeUrl={NONNA_APP_STORE_URL} />
               <GooglePlayBadge storeUrl={NONNA_GOOGLE_PLAY_URL} />
             </div>
+
+            <ShareInvite heading={heading} message={share} art="voice" />
           </div>
         </section>
       </main>
