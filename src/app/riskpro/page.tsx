@@ -13,6 +13,14 @@ import {
 } from "@/components/lab/LabChrome";
 import ShareInvite from "@/components/lab/ShareInvite";
 
+const RISKPRO_OG_IMAGE = {
+  url: "https://luthorlab.com/lab/riskpro-share.png",
+  width: 1200,
+  height: 630,
+  type: "image/png",
+  alt: "RiskPRO app icon on a light grey background",
+};
+
 export const metadata: Metadata = {
   title: "RiskPRO — An independent risk read on US/EU stocks and UCITS ETFs",
   description:
@@ -37,20 +45,14 @@ export const metadata: Metadata = {
     url: "https://luthorlab.com/riskpro",
     type: "website",
     locale: "en_US",
-    images: [
-      {
-        url: "https://luthorlab.com/lab/riskpro-og.png",
-        width: 1200,
-        height: 630,
-      },
-    ],
+    images: [RISKPRO_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: "RiskPRO — An independent risk read on US/EU stocks and UCITS ETFs",
     description:
       "RiskPRO gives you three risk dimensions, a clear verdict, and for UCITS funds the PRIIPs risk class computed from live market data — side by side with the fund's own KID. A LUTHOR Lab product.",
-    images: ["https://luthorlab.com/lab/riskpro-og.png"],
+    images: [RISKPRO_OG_IMAGE],
   },
 };
 
@@ -74,7 +76,6 @@ const SCREENSHOTS = [
 const share = {
   copied: "Copied",
   title: "RiskPRO – A clearer view of risk",
-  text: "See how risky a stock or UCITS ETF is, in one clear picture. Free on iPhone and Android.",
   url: "https://luthorlab.com/riskpro",
 };
 

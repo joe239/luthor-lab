@@ -222,7 +222,6 @@ export default function LabPage() {
             label="Share LUTHOR Lab"
             copied="Copied"
             title="LUTHOR Lab"
-            text={HOME_DESCRIPTION}
             url={HOME_URL}
           />
         }

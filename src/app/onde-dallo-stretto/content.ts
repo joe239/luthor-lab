@@ -82,9 +82,10 @@ export const ONDE_APP_STORE_URL = "https://apps.apple.com/it/app/onde-dallo-stre
 export const ONDE_GOOGLE_PLAY_URL =
   "https://play.google.com/store/apps/details?id=com.cusmanodev.ondedallostretto";
 
-/* Open Graph: FM-dial screenshot composed onto a 1200x630 brand-dark canvas. */
+/* Open Graph: App icon on a dark background. */
 export const ONDE_OG_IMAGE = {
-  url: "https://luthorlab.com/lab/onde-og.jpg",
+  url: "https://luthorlab.com/lab/onde-share.png",
+  type: "image/png",
   width: 1200,
   height: 630,
 } as const;

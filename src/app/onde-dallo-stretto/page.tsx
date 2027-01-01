@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { LabNav } from "@/components/lab/LabChrome";
 
+import { ONDE_OG_IMAGE, ONDE_STRINGS } from "./content";
 import OndeLocaleRedirect from "./OndeLocaleRedirect";
 
 /* Link-preview copy is Italian: the gate URL is what gets shared, and the app's
@@ -26,20 +27,13 @@ export const metadata: Metadata = {
     url: "https://luthorlab.com/onde-dallo-stretto",
     type: "website",
     locale: "it_IT",
-    images: [
-      {
-        url: "https://luthorlab.com/lab/onde-og.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Onde dallo Stretto app — tuned to 106.8 FM, SEGNALE BLU",
-      },
-    ],
+    images: [{ ...ONDE_OG_IMAGE, alt: ONDE_STRINGS.it.iconAlt }],
   },
   twitter: {
     card: "summary_large_image",
     title: GATE_TITLE,
     description: GATE_PREVIEW_DESCRIPTION,
-    images: ["https://luthorlab.com/lab/onde-og.jpg"],
+    images: [{ ...ONDE_OG_IMAGE, alt: ONDE_STRINGS.it.iconAlt }],
   },
 };
 

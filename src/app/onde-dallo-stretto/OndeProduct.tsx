@@ -101,10 +101,6 @@ export default function OndeProduct({ locale }: { locale: OndeLocale }) {
   const share = {
     copied,
     title: locale === "it" ? "Scarica Onde dallo Stretto!" : "Get Onde dallo Stretto!",
-    text:
-      locale === "it"
-        ? "Riscopri la magia di ascoltare le radio italiane come in macchina negli anni ’90. Gratis, senza pubblicità aggiunta e senza registrazione."
-        : "Tune Italian radio the way you would on a ’90s car stereo. Free, with no added ads and no sign-up.",
     url: "https://luthorlab.com/onde-dallo-stretto/",
   };
   const leadParas = Array.isArray(t.lead) ? t.lead : [t.lead];

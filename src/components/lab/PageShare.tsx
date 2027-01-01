@@ -6,7 +6,6 @@ export type ShareMessage = {
   label: string;
   copied: string;
   title: string;
-  text: string;
   url: string;
 };
 
@@ -37,7 +36,7 @@ function ShareIcon() {
   );
 }
 
-export default function PageShare({ label, copied, title, text, url, children, showLabel }: Props) {
+export default function PageShare({ label, copied, title, url, children, showLabel }: Props) {
   const button = useRef<HTMLButtonElement>(null);
   const busy = useRef(false);
   const nextTap = useRef(0);
@@ -58,7 +57,8 @@ export default function PageShare({ label, copied, title, text, url, children, s
     try {
       if (typeof navigator.share === "function") {
         try {
-          await navigator.share({ title, text, url });
+          // The link preview supplies the description. Keep the title for mail subjects.
+          await navigator.share({ title, url });
           return;
         } catch (error) {
           if ((error as Error | null)?.name === "AbortError") return;

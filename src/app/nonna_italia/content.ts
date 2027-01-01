@@ -20,7 +20,7 @@ type NonnaStrings = {
   privacyHref: string;
   footerNote: string;
   switcherLabel: string;
-  share: { heading: string; label: string; copied: string; title: string; text: string };
+  share: { heading: string; label: string; copied: string; title: string };
 };
 
 export const NONNA_STRINGS: Record<NonnaLocale, NonnaStrings> = {
@@ -64,7 +64,6 @@ export const NONNA_STRINGS: Record<NonnaLocale, NonnaStrings> = {
       label: "Share Nonna Italia",
       copied: "Copied",
       title: "Nonna Italia – 100 Sicilian expressions",
-      text: "How would Nonna say it? Listen to 100 Sicilian expressions on Nonna Italia, with subtitles in Italian, English and Sicilian.",
     },
   },
   it: {
@@ -105,14 +104,14 @@ export const NONNA_STRINGS: Record<NonnaLocale, NonnaStrings> = {
       label: "Condividi Nonna Italia",
       copied: "Copiato",
       title: "Nonna Italia – 100 espressioni in siciliano",
-      text: "Come lo direbbe la nonna? Su Nonna Italia trovi 100 espressioni in dialetto siciliano con sottotitoli in italiano, inglese e siciliano.",
     },
   },
 };
 
 /* Open Graph: app-icon tile on the showcase sky, native 1200x630. */
 export const NONNA_OG_IMAGE = {
-  url: "https://luthorlab.com/lab/nonna-og.jpg",
+  url: "https://luthorlab.com/lab/nonna-share.png",
+  type: "image/png",
   width: 1200,
   height: 630,
 } as const;

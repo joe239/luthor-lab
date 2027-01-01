@@ -49,13 +49,13 @@ export async function generateMetadata({
       url,
       type: "website",
       locale: ONDE_OG_LOCALES[lang],
-      images: [{ ...ONDE_OG_IMAGE, alt: t.shots[0].alt }],
+      images: [{ ...ONDE_OG_IMAGE, alt: t.iconAlt }],
     },
     twitter: {
       card: "summary_large_image",
       title: t.ogTitle,
       description: t.ogDescription,
-      images: [ONDE_OG_IMAGE.url],
+      images: [{ ...ONDE_OG_IMAGE, alt: t.iconAlt }],
     },
   };
 }

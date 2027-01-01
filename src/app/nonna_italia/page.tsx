@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: t.metaTitle,
     description: t.metaDescription,
-    images: [NONNA_OG_IMAGE.url],
+    images: [{ ...NONNA_OG_IMAGE, alt: t.iconAlt }],
   },
 };
 
