@@ -123,7 +123,7 @@ export default function RiskProPage() {
               <GooglePlayBadge storeUrl={RISKPRO_GOOGLE_PLAY_URL} />
             </div>
             <ShareInvite
-              heading="Tell a fellow investor"
+              heading="Tell a friend"
               message={{ ...share, label: "Share RiskPRO" }}
               art="chart"
             />
