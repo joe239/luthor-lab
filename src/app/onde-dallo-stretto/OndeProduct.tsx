@@ -6,7 +6,6 @@ import {
   LabNav,
   LAB_CONTACT_EMAIL,
 } from "@/components/lab/LabChrome";
-import PageShare from "@/components/lab/PageShare";
 import ShareInvite from "@/components/lab/ShareInvite";
 
 import {
@@ -18,25 +17,25 @@ import {
 } from "./content";
 import OndeLangSwitcher from "./OndeLangSwitcher";
 
-const shareLabels: Record<OndeLocale, [page: string, copied: string, invitation: string, action: string]> = {
-  it: ["Condividi questa pagina", "Copiato", "Non tenerla solo per te", "Condividi Onde"],
-  en: ["Share this page", "Copied", "Don’t keep it to yourself", "Share Onde"],
-  ja: ["このページを共有", "コピーしました", "友だちにも教えよう", "Ondeをシェア"],
-  fr: ["Partager cette page", "Copié", "Parlez-en à vos amis", "Partager Onde"],
-  de: ["Diese Seite teilen", "Kopiert", "Sag es deinen Freunden", "Onde teilen"],
-  es: ["Compartir esta página", "Copiado", "Cuéntaselo a tus amigos", "Compartir Onde"],
-  pl: ["Udostępnij tę stronę", "Skopiowano", "Powiedz znajomym", "Udostępnij Onde"],
-  sl: ["Deli to stran", "Kopirano", "Povej prijateljem", "Deli Onde"],
-  el: ["Κοινοποίηση αυτής της σελίδας", "Αντιγράφηκε", "Πες το στους φίλους σου", "Κοινοποίηση του Onde"],
-  pt: ["Partilhar esta página", "Copiado", "Conta aos teus amigos", "Partilhar Onde"],
-  ro: ["Distribuie această pagină", "Copiat", "Spune-le și prietenilor", "Distribuie Onde"],
-  hu: ["Oldal megosztása", "Másolva", "Szólj a barátaidnak", "Az Onde megosztása"],
-  cs: ["Sdílet tuto stránku", "Zkopírováno", "Řekni o ní přátelům", "Sdílet Onde"],
-  sk: ["Zdieľať túto stránku", "Skopírované", "Povedz o nej priateľom", "Zdieľať Onde"],
-  hr: ["Podijeli ovu stranicu", "Kopirano", "Reci prijateljima", "Podijeli Onde"],
-  zh: ["分享此页面", "已复制", "和朋友一起听", "分享 Onde"],
-  nl: ["Deze pagina delen", "Gekopieerd", "Vertel het je vrienden", "Onde delen"],
-  sv: ["Dela den här sidan", "Kopierat", "Tipsa dina vänner", "Dela Onde"],
+const shareLabels: Record<OndeLocale, [copied: string, invitation: string, action: string]> = {
+  it: ["Copiato", "Non tenerla solo per te", "Condividi Onde"],
+  en: ["Copied", "Don’t keep it to yourself", "Share Onde"],
+  ja: ["コピーしました", "友だちにも教えよう", "Ondeをシェア"],
+  fr: ["Copié", "Parlez-en à vos amis", "Partager Onde"],
+  de: ["Kopiert", "Sag es deinen Freunden", "Onde teilen"],
+  es: ["Copiado", "Cuéntaselo a tus amigos", "Compartir Onde"],
+  pl: ["Skopiowano", "Powiedz znajomym", "Udostępnij Onde"],
+  sl: ["Kopirano", "Povej prijateljem", "Deli Onde"],
+  el: ["Αντιγράφηκε", "Πες το στους φίλους σου", "Κοινοποίηση του Onde"],
+  pt: ["Copiado", "Conta aos teus amigos", "Partilhar Onde"],
+  ro: ["Copiat", "Spune-le și prietenilor", "Distribuie Onde"],
+  hu: ["Másolva", "Szólj a barátaidnak", "Az Onde megosztása"],
+  cs: ["Zkopírováno", "Řekni o ní přátelům", "Sdílet Onde"],
+  sk: ["Skopírované", "Povedz o nej priateľom", "Zdieľať Onde"],
+  hr: ["Kopirano", "Reci prijateljima", "Podijeli Onde"],
+  zh: ["已复制", "和朋友一起听", "分享 Onde"],
+  nl: ["Gekopieerd", "Vertel het je vrienden", "Onde delen"],
+  sv: ["Kopierat", "Tipsa dina vänner", "Dela Onde"],
 };
 
 /** Render light **bold** markers from content strings. */
@@ -90,7 +89,7 @@ function CarplayShot({ alt }: { alt: string }) {
 
 export default function OndeProduct({ locale }: { locale: OndeLocale }) {
   const t = ONDE_STRINGS[locale];
-  const [shareLabel, copied, invitation, action] = shareLabels[locale];
+  const [copied, invitation, action] = shareLabels[locale];
   const share = {
     copied,
     title: locale === "it" ? "Scarica Onde dallo Stretto!" : "Get Onde dallo Stretto!",
@@ -112,9 +111,7 @@ export default function OndeProduct({ locale }: { locale: OndeLocale }) {
 
       <main className="lab-main">
         <div className="lab-wrap">
-          <PageShare {...share} label={`${shareLabel} · Onde dallo Stretto`}>
-            <OndeLangSwitcher current={locale} />
-          </PageShare>
+          <OndeLangSwitcher current={locale} />
         </div>
 
         <header className="lab-hero">
