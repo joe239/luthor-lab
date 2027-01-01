@@ -1,17 +1,17 @@
 // Static Folio assets only. No document store access and no runtime URL cache.
 // The build inserts the exact version and SHA-256 of every application resource.
-const build="314a17712f3ef26b0ae5070f"
+const build="f158a71a168f32b6970409df"
 const digests={
-  "privacy/index.html": "1b72746ace1de59773bcfd9f40c10a29ed2d9aafa95ccff8f8af86fdceb85bfa",
-  "index.html": "990c6ffdfb3e44bf50f5c1c2c67009f1a871f4d7622872c4e288ab42b4012858",
-  "it/privacy/index.html": "72b45f6d9aba0994666c85ec81e59d3db480c712ec6607b08099ce8c17ac80c1",
-  "it/index.html": "46f3450868a5b446eaf76257d1a9870e8a6a26bde50bd31044c1276b2dabee44",
-  "fr/privacy/index.html": "6c07688425bec2fc1b9d2e716272a2b2b144d851641bbe4a43ef1e16cb208016",
-  "fr/index.html": "9836433d83914d693e4923ebc33e3e5a2919cd41c1141d856c1baf5517e41d2b",
-  "de/privacy/index.html": "af6e7eec9476e1ddb62f56cd3527740d1070fc02f95692fdf66ffa4280242d4d",
-  "de/index.html": "05df9757d8a7a108d481e34a34a4cbd50d90395fd9b0d2fc6ac1aea1f6d98113",
-  "es/privacy/index.html": "5e8e65168ef0dab9713b1f267b462c21c5c8309d4ecb0b101e2a5a85f120d7cf",
-  "es/index.html": "8691539b45ebc7980a1f9ca5357498af5cb20ce3399c3693ccddf2f9985d913b",
+  "privacy/index.html": "25be799001f9975ed040b124fc5b2329dd0491ace22a1834d6a0874e3ecf3acb",
+  "index.html": "38625b8d38f09429d6d02eb2066a0b580f9ed612442bf1eefb0545914ba9febd",
+  "it/privacy/index.html": "415e215a8dfb99bae01e7c088072d9cbea4b06188e7e6e3ab26a88d5d68988c0",
+  "it/index.html": "d42aac58d469bccaf6481fe53c759f6df3663763ef240986038f493266a39ce0",
+  "fr/privacy/index.html": "3812fe6174c8b2b9780c0d5d8062e1571d2ae61ec1af376d5bbfe46e6ca5f4b2",
+  "fr/index.html": "3ff05cd59589f550a17abf380e8b437baa50e9142e60d8993f465e4e7daa7a28",
+  "de/privacy/index.html": "58de76959bbf140dc62cb248bebd684a8a553d9d5ec6d735ddcfdea74357a87c",
+  "de/index.html": "ab7dba4ad974b9b1e443e8cc992437a1fcef1e70d0933077aa13d76fd80bdd33",
+  "es/privacy/index.html": "470a4efa4b0b917c47a9990c72957ad7b1808289fd9aa5676422029ee9313f33",
+  "es/index.html": "feafb6573db5850772d3fca543e296e144dd67a716d4cc80bc79eee6799ba334",
   "manifest.webmanifest": "ae67462331e0afe1bd547d6dbb203291902d5ba23171d0fd436097a06428caa0",
   "apple-touch-icon.png": "0554762750e83ee96536a29dc124b4b5214fcf1d3d10153015785d1a1dc4c743",
   "icon-192.png": "17fbf6e5768055574003d2b19e7a2dd66f27ae946b9772cdd3a322b2e52e0bbd",
@@ -19,26 +19,26 @@ const digests={
   "maskable-192.png": "b0b05c6d0ff99915d9e09e012e6ec08e8f4478984f17e02e51f9d53de47b6880",
   "maskable-512.png": "002999421ae8ba7089ecc53a3e2268929e9b9f6980b7fafe093dbd7c10b0e2f1",
   "print-118dc7e6118d4f7c.js": "118dc7e6118d4f7c1048451b91e83fcabe91d8c3b9cb530ba385d7a4c3cb3d57",
-  "read-2d9b9870ca6ee0fe.js": "2d9b9870ca6ee0fe574a51f48efda33668f80fbb7d7811dccaa94845e82181cd",
+  "read-f61fa972cd72ba23.js": "f61fa972cd72ba23af69718583c14ccc22c342e2b77befda69fa9e27f821951c",
   "ocr-56bfc00ab632317c.js": "56bfc00ab632317c01a079988e65f3b4ec60d6cbe2c37ba79c6649d774d74c23",
   "places-cb0d9ba689de9482.js": "cb0d9ba689de9482d57028207129167e44659733d49ac07ecd20421ef1f19225",
   "fonts-8c326ff072edf694.js": "8c326ff072edf69479fff334e9a45e870569fac43f9ab9abe74ba09c3495d66b",
   "welcome-d1b346aa67405de0.js": "d1b346aa67405de003e49a49354a0852c8c6dfd686365c8118272364ec1fe02c",
-  "editor-68c31121718141eb.js": "68c31121718141eb880e756f7b140fdf8ff9f46552d0c595d21d0219832c93f3"
+  "editor-3f871598eeaf004c.js": "3f871598eeaf004cba72dfe82d23a6a29a8683cd1eb26c0e249a7fe9e41e5e59"
 }
 // Cloudflare consumes the two email-protection directives. Pin that exact
 // HTML response as well, without modifying or normalizing fetched content.
 const edgeDigests={
-  "privacy/index.html": "220732c73b45518b79087f1dcb3edbe2a81513a8b4adc62a0dd3fab13bedd34b",
-  "index.html": "61f90b022b94ea961011685780b2a3d5fcc5a1e21ab1db9477872d2a9db2add1",
-  "it/privacy/index.html": "c20f53b78c86f9fd7ce54c17c58d2e1dc520a9e8aebc5fba5c4d7b32bc37c776",
-  "it/index.html": "5e868df939ef79342ff4ac5ca8119bf0f569ea5e7d9aa81573d480ca4b6ad281",
-  "fr/privacy/index.html": "7c43478d378563958b365cadc2f54ee8f2e5755d4a4313166425402541e7f999",
-  "fr/index.html": "7e3f0808b10209ec77fc2cf9dfc8c2a8c08132163bcd8471927fd8e0486c6fdd",
-  "de/privacy/index.html": "101f3f5ad03ab238efe911c6e2546983dad26344f66f27c35bffb11bb88017ea",
-  "de/index.html": "ea14f4ac33dc8eecb45ab0669185d821dd23c53c64514e0a614b62feb98c926d",
-  "es/privacy/index.html": "4230f08052a480eec1f71c5c6a472388533ab61b760314cbab261660e475a05c",
-  "es/index.html": "f3a51720c7b1c5087c503b324aae7e46ea285eac83ee1320d9e5060ae9360f05"
+  "privacy/index.html": "81ef937c15e628b02e35b451e7c55b0328d4934ea4df53e77a01c633a7789203",
+  "index.html": "1c0652d4a6d380b02a45b4f43ef61b610886285f7f855e8cd7c9e22003a31159",
+  "it/privacy/index.html": "b6a7c6f4ed09a8a43fb3bfbff4f5cec612cf8f72f72cdbd7d8b98f5c5d5ae1e1",
+  "it/index.html": "865c532357d70cd2469832bccf00c71423df6453f2a32d6891ce5864f920d86c",
+  "fr/privacy/index.html": "acf2623c42adf3b9b222fe50176e78a284bb181fc22bcac26f7cc67559d11de4",
+  "fr/index.html": "3ba7030e3ba759b40cba52fd990e8b34f623d27285ae937bbd01c6fe35520356",
+  "de/privacy/index.html": "cd8fcdd503bddd90562400815793ecc339152930d93bae76c6bdd104b15a4688",
+  "de/index.html": "41dcc51f70b9b66503ad6391ab2a002f02fee30ca981cc3d33f0a6594dc8fbcf",
+  "es/privacy/index.html": "464a4c6672746e0d4edbec536bab5dcdeabdc13e17674d6872711df67dc2dbd3",
+  "es/index.html": "b4576c288ed15747231faf30ae77cc6792577a14deb99541c95d2d90acd3e380"
 }
 const base=self.registration.scope
 if(new URL(base).pathname!=='/folio/')throw Error('Unexpected Folio scope')
