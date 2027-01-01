@@ -102,16 +102,14 @@
   flex-shrink: 0;
 }
 
-/* Keep one keyboard link, with only the mark and signature clickable. */
+/* The mark already includes 15px of whitespace on its right edge. */
 .lab-logo-mark--signed {
-  flex: 1;
   align-items: center;
-  justify-content: space-between;
-  pointer-events: none;
+  gap: 7px;
 }
 
-.lab-logo-mark--signed > * {
-  pointer-events: auto;
+.lab-logo-mark--signed > img {
+  transform: translateY(2px);
 }
 
 .lab-logo-word {
