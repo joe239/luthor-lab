@@ -8,9 +8,10 @@ type Props = {
   text: string;
   url: string;
   children?: ReactNode;
+  buttonContent?: ReactNode;
 };
 
-export default function PageShare({ label, copied, text, url, children }: Props) {
+export default function PageShare({ label, copied, text, url, children, buttonContent }: Props) {
   const button = useRef<HTMLButtonElement>(null);
   const busy = useRef(false);
   const nextTap = useRef(0);
@@ -64,19 +65,21 @@ export default function PageShare({ label, copied, text, url, children }: Props)
           title={label}
           onClick={share}
         >
-          <svg
-            aria-hidden="true"
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M12 15V2.25m-4.5 4.5 4.5-4.5 4.5 4.5M7.25 9.5H5.5a1.75 1.75 0 0 0-1.75 1.75v8.5A1.75 1.75 0 0 0 5.5 21.5h13a1.75 1.75 0 0 0 1.75-1.75v-8.5A1.75 1.75 0 0 0 18.5 9.5h-1.75" />
-          </svg>
+          {buttonContent ?? (
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M12 15V2.25m-4.5 4.5 4.5-4.5 4.5 4.5M7.25 9.5H5.5a1.75 1.75 0 0 0-1.75 1.75v8.5A1.75 1.75 0 0 0 5.5 21.5h13a1.75 1.75 0 0 0 1.75-1.75v-8.5A1.75 1.75 0 0 0 18.5 9.5h-1.75" />
+            </svg>
+          )}
         </button>
       </div>
       {children}

@@ -20,6 +20,7 @@ type NonnaStrings = {
   privacyHref: string;
   footerNote: string;
   switcherLabel: string;
+  share: { heading: string; label: string; copied: string; text: string };
 };
 
 export const NONNA_STRINGS: Record<NonnaLocale, NonnaStrings> = {
@@ -58,6 +59,12 @@ export const NONNA_STRINGS: Record<NonnaLocale, NonnaStrings> = {
     privacyHref: "/nonna_italia/privacy",
     footerNote: "Nonna Italia is a LUTHOR Lab product.",
     switcherLabel: "English",
+    share: {
+      heading: "Tell a friend about Nonna",
+      label: "Share Nonna Italia",
+      copied: "Copied",
+      text: "How would Nonna say it? Listen to 100 Sicilian expressions on Nonna Italia, with subtitles in Italian, English and Sicilian.",
+    },
   },
   it: {
     metaTitle: "Nonna Italia — Le espressioni delle nonne in dialetto siciliano",
@@ -92,6 +99,12 @@ export const NONNA_STRINGS: Record<NonnaLocale, NonnaStrings> = {
     privacyHref: "/nonna_italia/it/privacy",
     footerNote: "Nonna Italia è un prodotto LUTHOR Lab.",
     switcherLabel: "Italiano",
+    share: {
+      heading: "Presentala ai tuoi amici",
+      label: "Condividi Nonna Italia",
+      copied: "Copiato",
+      text: "Come lo direbbe la nonna? Su Nonna Italia trovi 100 espressioni in dialetto siciliano con sottotitoli in italiano, inglese e siciliano.",
+    },
   },
 };
 
